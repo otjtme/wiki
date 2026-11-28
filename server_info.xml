@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1795896987240</GeneratedAt>
+  <GeneratedAt>1795898187235</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>170</PlayersOnline>
+  <PlayersOnline>169</PlayersOnline>
   <TodayPeak>221</TodayPeak>
   <TotalPlayers>19005</TotalPlayers>
   <Season>
@@ -11,7 +11,12 @@
     <End>1796858114</End>
     <TimeRemaining>11d 2h</TimeRemaining>
   </Season>
-  <JailedPlayers count="14">
+  <JailedPlayers count="15">
+    <Player>
+      <Name>Goomailu</Name>
+      <EntryDate>2026-11-28 21:28:15</EntryDate>
+      <Duration>540</Duration>
+    </Player>
     <Player>
       <Name>Roniri</Name>
       <EntryDate>2026-11-28 20:10:43</EntryDate>
