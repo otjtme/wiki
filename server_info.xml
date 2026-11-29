@@ -1,17 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1795975097125</GeneratedAt>
+  <GeneratedAt>1795976297104</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>217</PlayersOnline>
+  <PlayersOnline>204</PlayersOnline>
   <TodayPeak>247</TodayPeak>
   <TotalPlayers>19035</TotalPlayers>
   <Season>
     <Id>14</Id>
     <Start>1794266114</Start>
     <End>1796858114</End>
-    <TimeRemaining>10d 5h</TimeRemaining>
+    <TimeRemaining>10d 4h</TimeRemaining>
   </Season>
-  <JailedPlayers count="14">
+  <JailedPlayers count="15">
+    <Player>
+      <Name>Xcariber</Name>
+      <EntryDate>2026-11-29 18:51:29</EntryDate>
+      <Duration>540</Duration>
+    </Player>
     <Player>
       <Name>Roniri</Name>
       <EntryDate>2026-11-28 20:10:43</EntryDate>
