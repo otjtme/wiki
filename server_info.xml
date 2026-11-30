@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1796049617305</GeneratedAt>
+  <GeneratedAt>1796050817360</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>243</PlayersOnline>
+  <PlayersOnline>242</PlayersOnline>
   <TodayPeak>257</TodayPeak>
   <TotalPlayers>19053</TotalPlayers>
   <Season>
@@ -11,7 +11,12 @@
     <End>1796858114</End>
     <TimeRemaining>9d 8h</TimeRemaining>
   </Season>
-  <JailedPlayers count="13">
+  <JailedPlayers count="14">
+    <Player>
+      <Name>mochi</Name>
+      <EntryDate>2026-11-30 15:52:34</EntryDate>
+      <Duration>2440</Duration>
+    </Player>
     <Player>
       <Name>Thinhyasuo</Name>
       <EntryDate>2026-11-20 16:55:54</EntryDate>
@@ -78,7 +83,7 @@
       <Duration>129600</Duration>
     </Player>
   </JailedPlayers>
-  <BannedPlayers count="87">
+  <BannedPlayers count="92">
     <Player>
       <Name>Adolf</Name>
       <DaysRemaining>106751970379</DaysRemaining>
@@ -105,6 +110,10 @@
     </Player>
     <Player>
       <Name>Bmail</Name>
+      <DaysRemaining>106751970379</DaysRemaining>
+    </Player>
+    <Player>
+      <Name>Brakol</Name>
       <DaysRemaining>106751970379</DaysRemaining>
     </Player>
     <Player>
@@ -241,6 +250,18 @@
     </Player>
     <Player>
       <Name>Mamit</Name>
+      <DaysRemaining>106751970379</DaysRemaining>
+    </Player>
+    <Player>
+      <Name>Mekiaa</Name>
+      <DaysRemaining>106751970379</DaysRemaining>
+    </Player>
+    <Player>
+      <Name>Mekiba</Name>
+      <DaysRemaining>106751970379</DaysRemaining>
+    </Player>
+    <Player>
+      <Name>Mekica</Name>
       <DaysRemaining>106751970379</DaysRemaining>
     </Player>
     <Player>
@@ -413,6 +434,10 @@
     </Player>
     <Player>
       <Name>Upinsz</Name>
+      <DaysRemaining>106751970379</DaysRemaining>
+    </Player>
+    <Player>
+      <Name>Veldvondul</Name>
       <DaysRemaining>106751970379</DaysRemaining>
     </Player>
     <Player>
