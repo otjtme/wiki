@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1796160196693</GeneratedAt>
+  <GeneratedAt>1796161396705</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>179</PlayersOnline>
+  <PlayersOnline>169</PlayersOnline>
   <TodayPeak>238</TodayPeak>
   <TotalPlayers>19087</TotalPlayers>
   <Season>
@@ -83,7 +83,7 @@
       <Duration>129600</Duration>
     </Player>
   </JailedPlayers>
-  <BannedPlayers count="94">
+  <BannedPlayers count="95">
     <Player>
       <Name>Adolf</Name>
       <DaysRemaining>106751970378</DaysRemaining>
@@ -366,6 +366,10 @@
     </Player>
     <Player>
       <Name>Queenone</Name>
+      <DaysRemaining>106751970378</DaysRemaining>
+    </Player>
+    <Player>
+      <Name>Ranarolo</Name>
       <DaysRemaining>106751970378</DaysRemaining>
     </Player>
     <Player>
