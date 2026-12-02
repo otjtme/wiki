@@ -754,7 +754,7 @@
 <stats>
 <level>795</level>
 <vocation>wizard</vocation>
-<exppoints>330493763249</exppoints>
+<exppoints>330495528183</exppoints>
 <achievement>123</achievement>
 <guild>BOPE</guild>
 <quota>2</quota>
@@ -1059,8 +1059,8 @@
 <stats>
 <level>744</level>
 <vocation>wizard</vocation>
-<exppoints>253512208560</exppoints>
-<achievement>179</achievement>
+<exppoints>253514327376</exppoints>
+<achievement>180</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
 <patent>Newbie</patent>
@@ -1338,7 +1338,7 @@
 <stats>
 <level>692</level>
 <vocation>warrior</vocation>
-<exppoints>190540500784</exppoints>
+<exppoints>190542206029</exppoints>
 <achievement>75</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1795,6 +1795,22 @@
 <rank type="pvp">4</rank>
 </ranks>
 </character>
+<character name="Victer">
+<stats>
+<level>622</level>
+<vocation>warrior</vocation>
+<exppoints>124022746943</exppoints>
+<achievement>174</achievement>
+<guild>BUG</guild>
+<quota>0</quota>
+<patent>Newbie</patent>
+<deaths>2026-12-02 01:40:40:-6201137347:Bodyslam:1;</deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">103</rank>
+<rank type="highscore_warrior">81</rank>
+</ranks>
+</character>
 <character name="Mrkacak">
 <stats>
 <level>622</level>
@@ -1807,8 +1823,8 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">103</rank>
-<rank type="highscore_warrior">81</rank>
+<rank type="highscore_global">104</rank>
+<rank type="highscore_warrior">82</rank>
 </ranks>
 </character>
 <character name="Switch">
@@ -1823,7 +1839,7 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">104</rank>
+<rank type="highscore_global">105</rank>
 <rank type="highscore_wizard">23</rank>
 <rank type="pvp">65</rank>
 </ranks>
@@ -1832,7 +1848,7 @@
 <stats>
 <level>621</level>
 <vocation>wizard</vocation>
-<exppoints>122977507793</exppoints>
+<exppoints>122977646595</exppoints>
 <achievement>87</achievement>
 <guild>NoVs</guild>
 <quota>1</quota>
@@ -1840,7 +1856,7 @@
 <deaths>2026-12-02 00:57:57:-0:Lukzada:1;2026-12-02 13:16:00:-0:Aatrox:1;</deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">105</rank>
+<rank type="highscore_global">106</rank>
 <rank type="highscore_wizard">24</rank>
 <rank type="stars_wizard">98</rank>
 <rank type="pvp">48</rank>
@@ -1858,7 +1874,7 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">106</rank>
+<rank type="highscore_global">107</rank>
 <rank type="highscore_wizard">25</rank>
 <rank type="stars_wizard">44</rank>
 <rank type="pvp">22</rank>
@@ -1876,8 +1892,8 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">107</rank>
-<rank type="highscore_warrior">82</rank>
+<rank type="highscore_global">108</rank>
+<rank type="highscore_warrior">83</rank>
 </ranks>
 </character>
 <character name="Slk">
@@ -1892,8 +1908,8 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">108</rank>
-<rank type="highscore_warrior">83</rank>
+<rank type="highscore_global">109</rank>
+<rank type="highscore_warrior">84</rank>
 <rank type="pvp">8</rank>
 </ranks>
 </character>
@@ -1909,25 +1925,9 @@
 <deaths>2026-12-02 07:26:31:-0:Eirene:1;2026-12-02 07:32:52:-0:Eirene:1;2026-12-02 07:57:48:-0:Kingwarr:1;2026-12-02 08:56:46:-0:Zorojuro:1;2026-12-02 09:26:22:-0:Reportme:1;2026-12-02 09:30:21:-0:Zenx:1;2026-12-02 17:11:37:-0:Uvv:1;2026-12-02 17:14:57:-0:Sayonara:1;</deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">109</rank>
-<rank type="highscore_warrior">84</rank>
-<rank type="pvp">77</rank>
-</ranks>
-</character>
-<character name="Victer">
-<stats>
-<level>614</level>
-<vocation>warrior</vocation>
-<exppoints>117821609596</exppoints>
-<achievement>174</achievement>
-<guild>BUG</guild>
-<quota>0</quota>
-<patent>Newbie</patent>
-<deaths>2026-12-02 01:40:40:-6201137347:Bodyslam:1;</deaths>
-</stats>
-<ranks>
 <rank type="highscore_global">110</rank>
 <rank type="highscore_warrior">85</rank>
+<rank type="pvp">77</rank>
 </ranks>
 </character>
 <character name="Youngthug">
@@ -2105,7 +2105,7 @@
 <stats>
 <level>603</level>
 <vocation>warrior</vocation>
-<exppoints>109251856345</exppoints>
+<exppoints>109253761177</exppoints>
 <achievement>66</achievement>
 <guild>NoVs</guild>
 <quota>0</quota>
@@ -2479,7 +2479,7 @@
 <stats>
 <level>573</level>
 <vocation>warrior</vocation>
-<exppoints>89390807208</exppoints>
+<exppoints>89390914308</exppoints>
 <achievement>83</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -3006,7 +3006,7 @@
 <stats>
 <level>544</level>
 <vocation>wizard</vocation>
-<exppoints>72490646649</exppoints>
+<exppoints>72495899812</exppoints>
 <achievement>145</achievement>
 <guild>Renegados</guild>
 <quota>0</quota>
@@ -3551,7 +3551,7 @@
 <stats>
 <level>517</level>
 <vocation>warrior</vocation>
-<exppoints>59050491865</exppoints>
+<exppoints>59051048785</exppoints>
 <achievement>251</achievement>
 <guild>BUG</guild>
 <quota>6</quota>
@@ -3566,7 +3566,7 @@
 <rank type="pvp">6</rank>
 </ranks>
 </character>
-<character name="Neo">
+<character name="Samuraii">
 <stats>
 <level>517</level>
 <vocation>wizard</vocation>
@@ -3669,7 +3669,7 @@
 <stats>
 <level>512</level>
 <vocation>wizard</vocation>
-<exppoints>56984307913</exppoints>
+<exppoints>56985985750</exppoints>
 <achievement>58</achievement>
 <guild>Renegados</guild>
 <quota>0</quota>
@@ -3819,7 +3819,7 @@
 <stats>
 <level>507</level>
 <vocation>warrior</vocation>
-<exppoints>54665047043</exppoints>
+<exppoints>54666703850</exppoints>
 <achievement>52</achievement>
 <guild>NoVs</guild>
 <quota>1</quota>
@@ -4518,7 +4518,7 @@
 <stats>
 <level>467</level>
 <vocation>wizard</vocation>
-<exppoints>39141789110</exppoints>
+<exppoints>39141805338</exppoints>
 <achievement>246</achievement>
 <guild>Gia</guild>
 <quota>3</quota>
@@ -5481,7 +5481,7 @@
 <stats>
 <level>417</level>
 <vocation>warrior</vocation>
-<exppoints>25026344239</exppoints>
+<exppoints>25029745636</exppoints>
 <achievement>185</achievement>
 <guild></guild>
 <quota>0</quota>
