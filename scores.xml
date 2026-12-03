@@ -79,7 +79,7 @@
 <stats>
 <level>973</level>
 <vocation>warrior</vocation>
-<exppoints>742709513630</exppoints>
+<exppoints>742709513868</exppoints>
 <achievement>209</achievement>
 <guild>BUG</guild>
 <quota>3</quota>
@@ -280,7 +280,7 @@
 <stats>
 <level>884</level>
 <vocation>warrior</vocation>
-<exppoints>507730168060</exppoints>
+<exppoints>507735904590</exppoints>
 <achievement>311</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -315,7 +315,7 @@
 <stats>
 <level>868</level>
 <vocation>warrior</vocation>
-<exppoints>471854557458</exppoints>
+<exppoints>471862654252</exppoints>
 <achievement>177</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -493,7 +493,7 @@
 <stats>
 <level>850</level>
 <vocation>warrior</vocation>
-<exppoints>432825644340</exppoints>
+<exppoints>432830783670</exppoints>
 <achievement>286</achievement>
 <guild></guild>
 <quota>9</quota>
@@ -665,7 +665,7 @@
 <stats>
 <level>813</level>
 <vocation>wizard</vocation>
-<exppoints>362369206011</exppoints>
+<exppoints>362369289171</exppoints>
 <achievement>259</achievement>
 <guild>BOPE</guild>
 <quota>4</quota>
@@ -719,7 +719,7 @@
 <stats>
 <level>805</level>
 <vocation>warrior</vocation>
-<exppoints>348954109474</exppoints>
+<exppoints>348957511774</exppoints>
 <achievement>260</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -812,7 +812,7 @@
 <stats>
 <level>778</level>
 <vocation>wizard</vocation>
-<exppoints>303246252160</exppoints>
+<exppoints>303251610656</exppoints>
 <achievement>400</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -918,7 +918,7 @@
 <stats>
 <level>761</level>
 <vocation>warrior</vocation>
-<exppoints>277902300702</exppoints>
+<exppoints>277902381061</exppoints>
 <achievement>192</achievement>
 <guild>Gia</guild>
 <quota>29</quota>
@@ -1042,7 +1042,7 @@
 <stats>
 <level>745</level>
 <vocation>warrior</vocation>
-<exppoints>255521907887</exppoints>
+<exppoints>255525664807</exppoints>
 <achievement>422</achievement>
 <guild>Gia</guild>
 <quota>0</quota>
@@ -1238,7 +1238,7 @@
 <vocation>wizard</vocation>
 <exppoints>215519336232</exppoints>
 <achievement>404</achievement>
-<guild></guild>
+<guild>Gia</guild>
 <quota>4</quota>
 <patent>Newbie</patent>
 <deaths></deaths>
@@ -1271,7 +1271,7 @@
 <stats>
 <level>711</level>
 <vocation>warrior</vocation>
-<exppoints>211924721367</exppoints>
+<exppoints>211929823596</exppoints>
 <achievement>131</achievement>
 <guild>Mthrfvk</guild>
 <quota>0</quota>
@@ -1546,7 +1546,7 @@
 <stats>
 <level>662</level>
 <vocation>warrior</vocation>
-<exppoints>158943658104</exppoints>
+<exppoints>158943663422</exppoints>
 <achievement>164</achievement>
 <guild>Gia</guild>
 <quota>0</quota>
@@ -1902,7 +1902,7 @@
 <stats>
 <level>617</level>
 <vocation>warrior</vocation>
-<exppoints>119651288698</exppoints>
+<exppoints>119655483266</exppoints>
 <achievement>92</achievement>
 <guild>Gia</guild>
 <quota>5</quota>
@@ -2122,7 +2122,7 @@
 <stats>
 <level>603</level>
 <vocation>warrior</vocation>
-<exppoints>109205728744</exppoints>
+<exppoints>109210156390</exppoints>
 <achievement>96</achievement>
 <guild>Gia</guild>
 <quota>0</quota>
@@ -2530,7 +2530,7 @@
 <stats>
 <level>564</level>
 <vocation>wizard</vocation>
-<exppoints>83934516350</exppoints>
+<exppoints>83936303480</exppoints>
 <achievement>258</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -3937,7 +3937,7 @@
 <stats>
 <level>505</level>
 <vocation>wizard</vocation>
-<exppoints>53878895815</exppoints>
+<exppoints>53880550555</exppoints>
 <achievement>86</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -3948,6 +3948,22 @@
 <rank type="highscore_global">229</rank>
 <rank type="highscore_wizard">72</rank>
 <rank type="pvp">73</rank>
+</ranks>
+</character>
+<character name="Artemis">
+<stats>
+<level>505</level>
+<vocation>wizard</vocation>
+<exppoints>53871335989</exppoints>
+<achievement>60</achievement>
+<guild>BOPE</guild>
+<quota>0</quota>
+<patent>Newbie</patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">230</rank>
+<rank type="highscore_wizard">73</rank>
 </ranks>
 </character>
 <character name="Jeffinnn">
@@ -3962,25 +3978,9 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">230</rank>
+<rank type="highscore_global">231</rank>
 <rank type="highscore_warrior">158</rank>
 <rank type="stars_warrior">83</rank>
-</ranks>
-</character>
-<character name="Artemis">
-<stats>
-<level>505</level>
-<vocation>wizard</vocation>
-<exppoints>53869729218</exppoints>
-<achievement>60</achievement>
-<guild>BOPE</guild>
-<quota>0</quota>
-<patent>Newbie</patent>
-<deaths></deaths>
-</stats>
-<ranks>
-<rank type="highscore_global">231</rank>
-<rank type="highscore_wizard">73</rank>
 </ranks>
 </character>
 <character name="Gluttony">
@@ -4686,7 +4686,7 @@
 <stats>
 <level>452</level>
 <vocation>wizard</vocation>
-<exppoints>34543669095</exppoints>
+<exppoints>34548684455</exppoints>
 <achievement>175</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -6275,7 +6275,7 @@
 <stats>
 <level>386</level>
 <vocation>warrior</vocation>
-<exppoints>18346790134</exppoints>
+<exppoints>18346790204</exppoints>
 <achievement>143</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -6787,7 +6787,7 @@
 </characters>
 <guilds>
 <guild name="BUG"><exppoints>120000000</exppoints><gold>42109</gold><platinum>0</platinum><leader>Weedking</leader><members>70</members><rank type="guild">1</rank></guild>
-<guild name="Gia"><exppoints>120000000</exppoints><gold>2471312</gold><platinum>1008</platinum><leader>Tigerla</leader><members>32</members><rank type="guild">2</rank></guild>
+<guild name="Gia"><exppoints>120000000</exppoints><gold>2471312</gold><platinum>1008</platinum><leader>Tigerla</leader><members>33</members><rank type="guild">2</rank></guild>
 <guild name="XYZ"><exppoints>85735765</exppoints><gold>0</gold><platinum>0</platinum><leader>Cinta</leader><members>17</members><rank type="guild">3</rank></guild>
 <guild name="LIBERTYW1"><exppoints>82655963</exppoints><gold>384470</gold><platinum>1646</platinum><leader>Ivibueno</leader><members>70</members><rank type="guild">4</rank></guild>
 <guild name="Fucker"><exppoints>58656279</exppoints><gold>105</gold><platinum>0</platinum><leader>Rolex</leader><members>52</members><rank type="guild">5</rank></guild>
