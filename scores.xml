@@ -315,7 +315,7 @@
 <stats>
 <level>876</level>
 <vocation>warrior</vocation>
-<exppoints>489060571381</exppoints>
+<exppoints>489063130487</exppoints>
 <achievement>177</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -331,7 +331,7 @@
 <stats>
 <level>874</level>
 <vocation>warrior</vocation>
-<exppoints>484744992524</exppoints>
+<exppoints>484748812424</exppoints>
 <achievement>319</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -788,7 +788,7 @@
 <stats>
 <level>787</level>
 <vocation>warrior</vocation>
-<exppoints>317961608270</exppoints>
+<exppoints>317963595144</exppoints>
 <achievement>282</achievement>
 <guild>BUG</guild>
 <quota>4</quota>
@@ -1317,7 +1317,7 @@
 <stats>
 <level>710</level>
 <vocation>warrior</vocation>
-<exppoints>210074768240</exppoints>
+<exppoints>210075026532</exppoints>
 <achievement>75</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -1796,7 +1796,7 @@
 <stats>
 <level>628</level>
 <vocation>wizard</vocation>
-<exppoints>128407894538</exppoints>
+<exppoints>128407894718</exppoints>
 <achievement>87</achievement>
 <guild>BUG</guild>
 <quota>4</quota>
@@ -2185,7 +2185,7 @@
 <stats>
 <level>600</level>
 <vocation>warrior</vocation>
-<exppoints>107331989920</exppoints>
+<exppoints>107336006170</exppoints>
 <achievement>14</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -2933,7 +2933,7 @@
 <stats>
 <level>548</level>
 <vocation>wizard</vocation>
-<exppoints>74434194576</exppoints>
+<exppoints>74437569595</exppoints>
 <achievement>145</achievement>
 <guild>FURY</guild>
 <quota>0</quota>
@@ -3123,7 +3123,7 @@
 <stats>
 <level>535</level>
 <vocation>wizard</vocation>
-<exppoints>67847771917</exppoints>
+<exppoints>67848440268</exppoints>
 <achievement>242</achievement>
 <guild>BrForce</guild>
 <quota>0</quota>
@@ -3632,7 +3632,7 @@
 <stats>
 <level>516</level>
 <vocation>wizard</vocation>
-<exppoints>58411012097</exppoints>
+<exppoints>58412878621</exppoints>
 <achievement>58</achievement>
 <guild>FURY</guild>
 <quota>0</quota>
@@ -4213,6 +4213,24 @@
 <rank type="highscore_warrior">166</rank>
 </ranks>
 </character>
+<character name="Silentking">
+<stats>
+<level>497</level>
+<vocation>wizard</vocation>
+<exppoints>50335298276</exppoints>
+<achievement>244</achievement>
+<guild>BUG</guild>
+<quota>0</quota>
+<patent>Newbie</patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">246</rank>
+<rank type="highscore_wizard">80</rank>
+<rank type="stars_global">68</rank>
+<rank type="stars_wizard">22</rank>
+</ranks>
+</character>
 <character name="Yunia">
 <stats>
 <level>497</level>
@@ -4225,26 +4243,8 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">246</rank>
-<rank type="highscore_warrior">167</rank>
-</ranks>
-</character>
-<character name="Silentking">
-<stats>
-<level>497</level>
-<vocation>wizard</vocation>
-<exppoints>50329709181</exppoints>
-<achievement>244</achievement>
-<guild>BUG</guild>
-<quota>0</quota>
-<patent>Newbie</patent>
-<deaths></deaths>
-</stats>
-<ranks>
 <rank type="highscore_global">247</rank>
-<rank type="highscore_wizard">80</rank>
-<rank type="stars_global">68</rank>
-<rank type="stars_wizard">22</rank>
+<rank type="highscore_warrior">167</rank>
 </ranks>
 </character>
 <character name="Qsw">
@@ -4865,7 +4865,7 @@
 <stats>
 <level>448</level>
 <vocation>wizard</vocation>
-<exppoints>33400858216</exppoints>
+<exppoints>33402358216</exppoints>
 <achievement>107</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -5249,7 +5249,7 @@
 <stats>
 <level>431</level>
 <vocation>warrior</vocation>
-<exppoints>28427219863</exppoints>
+<exppoints>28428611568</exppoints>
 <achievement>54</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -5282,7 +5282,7 @@
 <stats>
 <level>429</level>
 <vocation>warrior</vocation>
-<exppoints>27966549433</exppoints>
+<exppoints>27966966792</exppoints>
 <achievement>199</achievement>
 <guild>BrForce</guild>
 <quota>0</quota>
@@ -5893,7 +5893,7 @@
 <stats>
 <level>407</level>
 <vocation>warrior</vocation>
-<exppoints>22546582642</exppoints>
+<exppoints>22548483535</exppoints>
 <achievement>195</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -6787,7 +6787,7 @@
 </characters>
 <guilds>
 <guild name="BUG"><exppoints>120000000</exppoints><gold>42109</gold><platinum>0</platinum><leader>Weedking</leader><members>70</members><rank type="guild">1</rank></guild>
-<guild name="Gia"><exppoints>120000000</exppoints><gold>2671312</gold><platinum>8</platinum><leader>Tigerla</leader><members>15</members><rank type="guild">2</rank></guild>
+<guild name="Gia"><exppoints>120000000</exppoints><gold>2671312</gold><platinum>8</platinum><leader>Tigerla</leader><members>14</members><rank type="guild">2</rank></guild>
 <guild name="LIBERTYW1"><exppoints>104236175</exppoints><gold>384470</gold><platinum>146</platinum><leader>Ivibueno</leader><members>59</members><rank type="guild">3</rank></guild>
 <guild name="XYZ"><exppoints>97909552</exppoints><gold>0</gold><platinum>0</platinum><leader>Cinta</leader><members>20</members><rank type="guild">4</rank></guild>
 <guild name="BOPE"><exppoints>76127062</exppoints><gold>0</gold><platinum>9387</platinum><leader>Bopeadm</leader><members>68</members><rank type="guild">5</rank></guild>
@@ -6795,7 +6795,7 @@
 <guild name="Anomali"><exppoints>47008010</exppoints><gold>2052</gold><platinum>40</platinum><leader>Djsoda</leader><members>58</members><rank type="guild">7</rank></guild>
 <guild name="NoVs"><exppoints>42997579</exppoints><gold>0</gold><platinum>4</platinum><leader>Kinggzz</leader><members>22</members><rank type="guild">8</rank></guild>
 <guild name="SLYON"><exppoints>38007685</exppoints><gold>204050</gold><platinum>70</platinum><leader>Slyzzin</leader><members>15</members><rank type="guild">9</rank></guild>
-<guild name="TGLEPQBAZ"><exppoints>34999224</exppoints><gold>0</gold><platinum>0</platinum><leader>Loboleri</leader><members>12</members><rank type="guild">10</rank></guild>
+<guild name="TGLEPQBAZ"><exppoints>35583424</exppoints><gold>0</gold><platinum>0</platinum><leader>Loboleri</leader><members>13</members><rank type="guild">10</rank></guild>
 <guild name="MonkyDLufy"><exppoints>27816494</exppoints><gold>0</gold><platinum>0</platinum><leader>Mzkeroppi</leader><members>6</members><rank type="guild">11</rank></guild>
 <guild name="BrForce"><exppoints>24812779</exppoints><gold>0</gold><platinum>21</platinum><leader>Franklin</leader><members>27</members><rank type="guild">12</rank></guild>
 <guild name="NoMercy"><exppoints>16499390</exppoints><gold>0</gold><platinum>100</platinum><leader>Takanome</leader><members>7</members><rank type="guild">13</rank></guild>
