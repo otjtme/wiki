@@ -7,12 +7,12 @@
 <stats>
 <level>1091</level>
 <vocation>warrior</vocation>
-<exppoints>1177628720292</exppoints>
+<exppoints>1177628773008</exppoints>
 <achievement>294</achievement>
 <guild>HepMar</guild>
 <quota>0</quota>
 <patent>Newbie</patent>
-<deaths>2026-12-10 00:53:33:-0:Lukzada:1;2026-12-10 11:50:42:-0:Flower:1;2026-12-10 11:58:50:-0:Retrospect:1;2026-12-10 12:08:56:-0:Reportme:1;2026-12-10 12:13:00:-0:Qinmu:1;2026-12-10 12:17:04:-58881431436:Flower:1;2026-12-10 12:21:39:-0:Ryden:1;2026-12-10 12:26:54:-0:Uvv:1;2026-12-10 12:37:39:-0:Heisenberg:1;</deaths>
+<deaths>2026-12-10 00:53:33:-0:Lukzada:1;2026-12-10 11:50:42:-0:Flower:1;2026-12-10 11:58:50:-0:Retrospect:1;2026-12-10 12:08:56:-0:Reportme:1;2026-12-10 12:13:00:-0:Qinmu:1;2026-12-10 12:17:04:-58881431436:Flower:1;2026-12-10 12:21:39:-0:Ryden:1;2026-12-10 12:26:54:-0:Uvv:1;2026-12-10 12:37:39:-0:Heisenberg:1;2026-12-10 12:48:04:-0:Reportme:1;2026-12-10 12:50:56:-0:Armker:1;</deaths>
 </stats>
 <ranks>
 <rank type="highscore_global">1</rank>
@@ -25,18 +25,19 @@
 <stats>
 <level>1072</level>
 <vocation>wizard</vocation>
-<exppoints>1094752503966</exppoints>
+<exppoints>1094752602684</exppoints>
 <achievement>490</achievement>
 <guild>HepMar</guild>
-<quota>0</quota>
+<quota>1</quota>
 <patent>Newbie</patent>
-<deaths>2026-12-10 12:26:03:-0:Rmayzoon:1;</deaths>
+<deaths>2026-12-10 12:26:03:-0:Rmayzoon:1;2026-12-10 12:44:19:-0:Retrospect:1;</deaths>
 </stats>
 <ranks>
 <rank type="highscore_global">2</rank>
 <rank type="highscore_wizard">1</rank>
 <rank type="stars_global">1</rank>
 <rank type="stars_wizard">1</rank>
+<rank type="pvp">33</rank>
 </ranks>
 </character>
 <character name="Dararank">
@@ -80,16 +81,15 @@
 <exppoints>754561256043</exppoints>
 <achievement>210</achievement>
 <guild>BUG</guild>
-<quota>3</quota>
+<quota>0</quota>
 <patent>Newbie</patent>
-<deaths></deaths>
+<deaths>2026-12-10 12:54:19:-0:Sayonara:1;</deaths>
 </stats>
 <ranks>
 <rank type="highscore_global">5</rank>
 <rank type="highscore_warrior">4</rank>
 <rank type="stars_global">99</rank>
 <rank type="stars_warrior">69</rank>
-<rank type="pvp">14</rank>
 </ranks>
 </character>
 <character name="Jpking">
@@ -161,7 +161,7 @@
 <rank type="highscore_warrior">8</rank>
 <rank type="stars_global">97</rank>
 <rank type="stars_warrior">67</rank>
-<rank type="pvp">32</rank>
+<rank type="pvp">43</rank>
 </ranks>
 </character>
 <character name="Rog">
@@ -240,7 +240,7 @@
 <stats>
 <level>891</level>
 <vocation>warrior</vocation>
-<exppoints>523412756125</exppoints>
+<exppoints>523412848525</exppoints>
 <achievement>237</achievement>
 <guild>HepMar</guild>
 <quota>0</quota>
@@ -270,7 +270,7 @@
 <rank type="highscore_warrior">14</rank>
 <rank type="stars_global">76</rank>
 <rank type="stars_warrior">52</rank>
-<rank type="pvp">15</rank>
+<rank type="pvp">14</rank>
 </ranks>
 </character>
 <character name="Ltsub">
@@ -339,7 +339,7 @@
 <rank type="highscore_warrior">18</rank>
 <rank type="stars_global">22</rank>
 <rank type="stars_warrior">13</rank>
-<rank type="pvp">26</rank>
+<rank type="pvp">20</rank>
 </ranks>
 </character>
 <character name="Luskridys">
@@ -403,7 +403,7 @@
 <vocation>wizard</vocation>
 <exppoints>471336010683</exppoints>
 <achievement>381</achievement>
-<guild>BUG</guild>
+<guild>HepMar</guild>
 <quota>14</quota>
 <patent>Soldier</patent>
 <deaths></deaths>
@@ -484,7 +484,7 @@
 <rank type="highscore_warrior">23</rank>
 <rank type="stars_global">94</rank>
 <rank type="stars_warrior">65</rank>
-<rank type="pvp">53</rank>
+<rank type="pvp">51</rank>
 </ranks>
 </character>
 <character name="Mochi">
@@ -636,7 +636,7 @@
 <rank type="highscore_global">36</rank>
 <rank type="highscore_wizard">7</rank>
 <rank type="stars_wizard">66</rank>
-<rank type="pvp">57</rank>
+<rank type="pvp">32</rank>
 </ranks>
 </character>
 <character name="Deathnotee">
@@ -734,7 +734,7 @@
 <exppoints>349034507302</exppoints>
 <achievement>261</achievement>
 <guild></guild>
-<quota>1</quota>
+<quota>2</quota>
 <patent>Newbie</patent>
 <deaths></deaths>
 </stats>
@@ -743,7 +743,7 @@
 <rank type="highscore_warrior">34</rank>
 <rank type="stars_global">52</rank>
 <rank type="stars_warrior">36</rank>
-<rank type="pvp">51</rank>
+<rank type="pvp">21</rank>
 </ranks>
 </character>
 <character name="Apelao">
@@ -786,7 +786,7 @@
 <stats>
 <level>787</level>
 <vocation>warrior</vocation>
-<exppoints>317988368454</exppoints>
+<exppoints>317988489729</exppoints>
 <achievement>282</achievement>
 <guild>HepMar</guild>
 <quota>0</quota>
@@ -833,7 +833,7 @@
 <rank type="highscore_warrior">38</rank>
 <rank type="stars_global">21</rank>
 <rank type="stars_warrior">12</rank>
-<rank type="pvp">9</rank>
+<rank type="pvp">10</rank>
 </ranks>
 </character>
 <character name="Zarethia">
@@ -894,7 +894,7 @@
 <stats>
 <level>776</level>
 <vocation>warrior</vocation>
-<exppoints>299882488148</exppoints>
+<exppoints>299885215533</exppoints>
 <achievement>193</achievement>
 <guild>Gia</guild>
 <quota>5</quota>
@@ -905,7 +905,7 @@
 <rank type="highscore_global">51</rank>
 <rank type="highscore_warrior">41</rank>
 <rank type="stars_warrior">83</rank>
-<rank type="pvp">11</rank>
+<rank type="pvp">9</rank>
 </ranks>
 </character>
 <character name="Bikky">
@@ -964,7 +964,7 @@
 <stats>
 <level>762</level>
 <vocation>wizard</vocation>
-<exppoints>278785300645</exppoints>
+<exppoints>278785359550</exppoints>
 <achievement>84</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -974,7 +974,7 @@
 <ranks>
 <rank type="highscore_global">55</rank>
 <rank type="highscore_wizard">12</rank>
-<rank type="pvp">25</rank>
+<rank type="pvp">24</rank>
 </ranks>
 </character>
 <character name="Lexus">
@@ -993,7 +993,7 @@
 <rank type="highscore_warrior">44</rank>
 <rank type="stars_global">5</rank>
 <rank type="stars_warrior">3</rank>
-<rank type="pvp">43</rank>
+<rank type="pvp">47</rank>
 </ranks>
 </character>
 <character name="Zenx">
@@ -1010,7 +1010,7 @@
 <ranks>
 <rank type="highscore_global">57</rank>
 <rank type="highscore_warrior">45</rank>
-<rank type="pvp">16</rank>
+<rank type="pvp">26</rank>
 </ranks>
 </character>
 <character name="Hypnos">
@@ -1020,7 +1020,7 @@
 <exppoints>268055849568</exppoints>
 <achievement>184</achievement>
 <guild>BUG</guild>
-<quota>6</quota>
+<quota>7</quota>
 <patent>Recruit</patent>
 <deaths></deaths>
 </stats>
@@ -1028,7 +1028,7 @@
 <rank type="highscore_global">58</rank>
 <rank type="highscore_wizard">13</rank>
 <rank type="stars_wizard">40</rank>
-<rank type="pvp">8</rank>
+<rank type="pvp">7</rank>
 </ranks>
 </character>
 <character name="Jsix">
@@ -1123,7 +1123,7 @@
 <stats>
 <level>735</level>
 <vocation>warrior</vocation>
-<exppoints>241656562469</exppoints>
+<exppoints>241656733829</exppoints>
 <achievement>271</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1206,7 +1206,7 @@
 <rank type="highscore_wizard">15</rank>
 <rank type="stars_global">26</rank>
 <rank type="stars_wizard">10</rank>
-<rank type="pvp">30</rank>
+<rank type="pvp">58</rank>
 </ranks>
 </character>
 <character name="Veldoraa">
@@ -1325,7 +1325,7 @@
 <ranks>
 <rank type="highscore_global">75</rank>
 <rank type="highscore_warrior">58</rank>
-<rank type="pvp">37</rank>
+<rank type="pvp">34</rank>
 </ranks>
 </character>
 <character name="Sova">
@@ -1358,7 +1358,7 @@
 <ranks>
 <rank type="highscore_global">77</rank>
 <rank type="highscore_wizard">18</rank>
-<rank type="pvp">41</rank>
+<rank type="pvp">39</rank>
 </ranks>
 </character>
 <character name="Relax">
@@ -1394,7 +1394,7 @@
 <rank type="highscore_warrior">61</rank>
 <rank type="stars_global">12</rank>
 <rank type="stars_warrior">6</rank>
-<rank type="pvp">38</rank>
+<rank type="pvp">27</rank>
 </ranks>
 </character>
 <character name="Paypal">
@@ -1411,7 +1411,7 @@
 <ranks>
 <rank type="highscore_global">80</rank>
 <rank type="highscore_warrior">62</rank>
-<rank type="pvp">40</rank>
+<rank type="pvp">37</rank>
 </ranks>
 </character>
 <character name="Optimuz">
@@ -1447,7 +1447,7 @@
 <rank type="highscore_global">82</rank>
 <rank type="highscore_wizard">19</rank>
 <rank type="stars_wizard">38</rank>
-<rank type="pvp">61</rank>
+<rank type="pvp">42</rank>
 </ranks>
 </character>
 <character name="Tiringa">
@@ -1804,7 +1804,7 @@
 <rank type="highscore_global">103</rank>
 <rank type="highscore_wizard">23</rank>
 <rank type="stars_wizard">99</rank>
-<rank type="pvp">10</rank>
+<rank type="pvp">11</rank>
 </ranks>
 </character>
 <character name="Bigbanana">
@@ -1822,7 +1822,7 @@
 <rank type="highscore_global">104</rank>
 <rank type="highscore_wizard">24</rank>
 <rank type="stars_wizard">45</rank>
-<rank type="pvp">19</rank>
+<rank type="pvp">16</rank>
 </ranks>
 </character>
 <character name="Slk">
@@ -1839,7 +1839,7 @@
 <ranks>
 <rank type="highscore_global">105</rank>
 <rank type="highscore_warrior">81</rank>
-<rank type="pvp">7</rank>
+<rank type="pvp">8</rank>
 </ranks>
 </character>
 <character name="Gibson">
@@ -1863,7 +1863,7 @@
 <stats>
 <level>624</level>
 <vocation>wizard</vocation>
-<exppoints>125452939379</exppoints>
+<exppoints>125453159879</exppoints>
 <achievement>52</achievement>
 <guild></guild>
 <quota>1</quota>
@@ -1873,7 +1873,7 @@
 <ranks>
 <rank type="highscore_global">107</rank>
 <rank type="highscore_wizard">25</rank>
-<rank type="pvp">50</rank>
+<rank type="pvp">44</rank>
 </ranks>
 </character>
 <character name="Victer">
@@ -1896,7 +1896,7 @@
 <stats>
 <level>620</level>
 <vocation>warrior</vocation>
-<exppoints>122304602871</exppoints>
+<exppoints>122304629051</exppoints>
 <achievement>133</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -1906,7 +1906,7 @@
 <ranks>
 <rank type="highscore_global">109</rank>
 <rank type="highscore_warrior">84</rank>
-<rank type="pvp">54</rank>
+<rank type="pvp">52</rank>
 </ranks>
 </character>
 <character name="Ktk">
@@ -1923,14 +1923,14 @@
 <ranks>
 <rank type="highscore_global">110</rank>
 <rank type="highscore_warrior">85</rank>
-<rank type="pvp">60</rank>
+<rank type="pvp">31</rank>
 </ranks>
 </character>
 <character name="Youngthug">
 <stats>
 <level>613</level>
 <vocation>warrior</vocation>
-<exppoints>117241062208</exppoints>
+<exppoints>117242312208</exppoints>
 <achievement>187</achievement>
 <guild>NoVs</guild>
 <quota>0</quota>
@@ -2116,7 +2116,7 @@
 <stats>
 <level>603</level>
 <vocation>warrior</vocation>
-<exppoints>109316817286</exppoints>
+<exppoints>109318764356</exppoints>
 <achievement>96</achievement>
 <guild>Gia</guild>
 <quota>0</quota>
@@ -2175,7 +2175,7 @@
 <ranks>
 <rank type="highscore_global">125</rank>
 <rank type="highscore_warrior">95</rank>
-<rank type="pvp">17</rank>
+<rank type="pvp">19</rank>
 </ranks>
 </character>
 <character name="Suckwow">
@@ -2224,7 +2224,7 @@
 <ranks>
 <rank type="highscore_global">128</rank>
 <rank type="highscore_warrior">98</rank>
-<rank type="pvp">59</rank>
+<rank type="pvp">55</rank>
 </ranks>
 </character>
 <character name="Lukezada">
@@ -2278,7 +2278,7 @@
 <rank type="highscore_warrior">100</rank>
 <rank type="stars_global">64</rank>
 <rank type="stars_warrior">45</rank>
-<rank type="pvp">58</rank>
+<rank type="pvp">48</rank>
 </ranks>
 </character>
 <character name="Rare">
@@ -2381,7 +2381,7 @@
 <rank type="highscore_wizard">34</rank>
 <rank type="stars_global">17</rank>
 <rank type="stars_wizard">9</rank>
-<rank type="pvp">36</rank>
+<rank type="pvp">56</rank>
 </ranks>
 </character>
 <character name="Vingky">
@@ -2467,7 +2467,7 @@
 <rank type="highscore_warrior">105</rank>
 <rank type="stars_global">20</rank>
 <rank type="stars_warrior">11</rank>
-<rank type="pvp">31</rank>
+<rank type="pvp">60</rank>
 </ranks>
 </character>
 <character name="Dagger">
@@ -2507,10 +2507,10 @@
 <stats>
 <level>571</level>
 <vocation>warrior</vocation>
-<exppoints>88024738535</exppoints>
+<exppoints>88024767488</exppoints>
 <achievement>242</achievement>
 <guild>BUG</guild>
-<quota>1</quota>
+<quota>2</quota>
 <patent>Newbie</patent>
 <deaths>2026-12-10 09:44:12:-0:Armker:1;2026-12-10 11:33:32:-0:Lexus:1;2026-12-10 12:06:04:-0:Sayonara:1;</deaths>
 </stats>
@@ -2519,7 +2519,7 @@
 <rank type="highscore_warrior">107</rank>
 <rank type="stars_global">72</rank>
 <rank type="stars_warrior">48</rank>
-<rank type="pvp">52</rank>
+<rank type="pvp">18</rank>
 </ranks>
 </character>
 <character name="Zyronkt">
@@ -2543,7 +2543,7 @@
 <stats>
 <level>570</level>
 <vocation>warrior</vocation>
-<exppoints>87252032125</exppoints>
+<exppoints>87252101772</exppoints>
 <achievement>108</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -2553,7 +2553,7 @@
 <ranks>
 <rank type="highscore_global">147</rank>
 <rank type="highscore_warrior">108</rank>
-<rank type="pvp">22</rank>
+<rank type="pvp">23</rank>
 </ranks>
 </character>
 <character name="Killer">
@@ -2570,7 +2570,7 @@
 <ranks>
 <rank type="highscore_global">148</rank>
 <rank type="highscore_warrior">109</rank>
-<rank type="pvp">35</rank>
+<rank type="pvp">36</rank>
 </ranks>
 </character>
 <character name="Destino">
@@ -2638,7 +2638,7 @@
 <ranks>
 <rank type="highscore_global">152</rank>
 <rank type="highscore_warrior">111</rank>
-<rank type="pvp">21</rank>
+<rank type="pvp">25</rank>
 </ranks>
 </character>
 <character name="Elizabeht">
@@ -2687,7 +2687,7 @@
 <ranks>
 <rank type="highscore_global">155</rank>
 <rank type="highscore_warrior">114</rank>
-<rank type="pvp">63</rank>
+<rank type="pvp">61</rank>
 </ranks>
 </character>
 <character name="Nasty">
@@ -2769,7 +2769,7 @@
 <ranks>
 <rank type="highscore_global">160</rank>
 <rank type="highscore_warrior">118</rank>
-<rank type="pvp">48</rank>
+<rank type="pvp">30</rank>
 </ranks>
 </character>
 <character name="Innocent">
@@ -2803,14 +2803,14 @@
 <ranks>
 <rank type="highscore_global">162</rank>
 <rank type="highscore_wizard">44</rank>
-<rank type="pvp">18</rank>
+<rank type="pvp">17</rank>
 </ranks>
 </character>
 <character name="Kimzy">
 <stats>
 <level>555</level>
 <vocation>wizard</vocation>
-<exppoints>78758282971</exppoints>
+<exppoints>78759718947</exppoints>
 <achievement>131</achievement>
 <guild>NoVs</guild>
 <quota>0</quota>
@@ -3036,7 +3036,7 @@
 <stats>
 <level>542</level>
 <vocation>warrior</vocation>
-<exppoints>71585435962</exppoints>
+<exppoints>71585704444</exppoints>
 <achievement>198</achievement>
 <guild>BrForce</guild>
 <quota>0</quota>
@@ -3421,7 +3421,7 @@
 <rank type="highscore_warrior">138</rank>
 <rank type="stars_global">63</rank>
 <rank type="stars_warrior">44</rank>
-<rank type="pvp">70</rank>
+<rank type="pvp">62</rank>
 </ranks>
 </character>
 <character name="Soft">
@@ -3573,7 +3573,7 @@
 <ranks>
 <rank type="highscore_global">207</rank>
 <rank type="highscore_wizard">65</rank>
-<rank type="pvp">67</rank>
+<rank type="pvp">66</rank>
 </ranks>
 </character>
 <character name="Gukop">
@@ -3821,7 +3821,7 @@
 <ranks>
 <rank type="highscore_global">222</rank>
 <rank type="highscore_warrior">153</rank>
-<rank type="pvp">55</rank>
+<rank type="pvp">38</rank>
 </ranks>
 </character>
 <character name="Blackwhite">
@@ -4067,7 +4067,7 @@
 <stats>
 <level>504</level>
 <vocation>warrior</vocation>
-<exppoints>53438543868</exppoints>
+<exppoints>53440043868</exppoints>
 <achievement>175</achievement>
 <guild>XYZ</guild>
 <quota>0</quota>
@@ -4233,7 +4233,7 @@
 <stats>
 <level>497</level>
 <vocation>warrior</vocation>
-<exppoints>50350548345</exppoints>
+<exppoints>50352048345</exppoints>
 <achievement>184</achievement>
 <guild>XYZ</guild>
 <quota>0</quota>
@@ -4292,7 +4292,7 @@
 <ranks>
 <rank type="highscore_global">250</rank>
 <rank type="highscore_wizard">81</rank>
-<rank type="pvp">69</rank>
+<rank type="pvp">67</rank>
 </ranks>
 </character>
 <character name="Skylordd">
@@ -4392,7 +4392,7 @@
 <ranks>
 <rank type="highscore_global">256</rank>
 <rank type="highscore_warrior">174</rank>
-<rank type="pvp">47</rank>
+<rank type="pvp">49</rank>
 </ranks>
 </character>
 <character name="Furyblack">
@@ -4409,7 +4409,7 @@
 <ranks>
 <rank type="highscore_global">257</rank>
 <rank type="highscore_warrior">175</rank>
-<rank type="pvp">44</rank>
+<rank type="pvp">53</rank>
 </ranks>
 </character>
 <character name="Hanli">
@@ -4541,7 +4541,7 @@
 <rank type="highscore_global">265</rank>
 <rank type="highscore_warrior">180</rank>
 <rank type="stars_warrior">96</rank>
-<rank type="pvp">20</rank>
+<rank type="pvp">15</rank>
 </ranks>
 </character>
 <character name="Backman">
@@ -4856,7 +4856,7 @@
 <ranks>
 <rank type="highscore_global">284</rank>
 <rank type="highscore_warrior">190</rank>
-<rank type="pvp">29</rank>
+<rank type="pvp">41</rank>
 </ranks>
 </character>
 <character name="PB-Rudoz">
@@ -4890,7 +4890,7 @@
 <ranks>
 <rank type="highscore_global">286</rank>
 <rank type="highscore_warrior">191</rank>
-<rank type="pvp">56</rank>
+<rank type="pvp">46</rank>
 </ranks>
 </character>
 <character name="Wwwwww">
@@ -4907,7 +4907,7 @@
 <ranks>
 <rank type="highscore_global">287</rank>
 <rank type="highscore_wizard">96</rank>
-<rank type="pvp">49</rank>
+<rank type="pvp">50</rank>
 </ranks>
 </character>
 <character name="Semxora">
@@ -5154,7 +5154,7 @@
 <ranks>
 <rank type="highscore_global">302</rank>
 <rank type="highscore_wizard">104</rank>
-<rank type="pvp">39</rank>
+<rank type="pvp">54</rank>
 </ranks>
 </character>
 <character name="Frogx">
@@ -5188,7 +5188,7 @@
 <ranks>
 <rank type="highscore_global">304</rank>
 <rank type="highscore_warrior">199</rank>
-<rank type="pvp">24</rank>
+<rank type="pvp">22</rank>
 </ranks>
 </character>
 <character name="Vovi">
@@ -5364,7 +5364,7 @@
 <stats>
 <level>425</level>
 <vocation>wizard</vocation>
-<exppoints>26877325809</exppoints>
+<exppoints>26878825809</exppoints>
 <achievement>132</achievement>
 <guild>XYZ</guild>
 <quota>0</quota>
@@ -5590,7 +5590,7 @@
 <rank type="highscore_global">328</rank>
 <rank type="highscore_wizard">110</rank>
 <rank type="stars_wizard">36</rank>
-<rank type="pvp">45</rank>
+<rank type="pvp">29</rank>
 </ranks>
 </character>
 <character name="Kintils">
@@ -5868,7 +5868,7 @@
 <ranks>
 <rank type="highscore_global">345</rank>
 <rank type="highscore_wizard">118</rank>
-<rank type="pvp">62</rank>
+<rank type="pvp">71</rank>
 </ranks>
 </character>
 <character name="Heverton">
@@ -6002,7 +6002,7 @@
 <rank type="highscore_global">353</rank>
 <rank type="highscore_warrior">232</rank>
 <rank type="stars_warrior">99</rank>
-<rank type="pvp">64</rank>
+<rank type="pvp">63</rank>
 </ranks>
 </character>
 <character name="Cadbury">
@@ -6354,7 +6354,7 @@
 <stats>
 <level>385</level>
 <vocation>wizard</vocation>
-<exppoints>18110513148</exppoints>
+<exppoints>18112713080</exppoints>
 <achievement>209</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -6784,7 +6784,7 @@
 </character>
 </characters>
 <guilds>
-<guild name="BUG"><exppoints>120000000</exppoints><gold>42109</gold><platinum>0</platinum><leader>Weedking</leader><members>63</members><rank type="guild">1</rank></guild>
+<guild name="BUG"><exppoints>120000000</exppoints><gold>42109</gold><platinum>0</platinum><leader>Weedking</leader><members>62</members><rank type="guild">1</rank></guild>
 <guild name="Gia"><exppoints>120000000</exppoints><gold>2671312</gold><platinum>8</platinum><leader>Tigerla</leader><members>17</members><rank type="guild">2</rank></guild>
 <guild name="LIBERTYW1"><exppoints>107984070</exppoints><gold>384470</gold><platinum>196</platinum><leader>Ivibueno</leader><members>62</members><rank type="guild">3</rank></guild>
 <guild name="XYZ"><exppoints>100701706</exppoints><gold>0</gold><platinum>0</platinum><leader>Cinta</leader><members>20</members><rank type="guild">4</rank></guild>
@@ -6838,8 +6838,8 @@
 <guild name="Smadi Ndai"><exppoints>1145895</exppoints><gold>868</gold><platinum>29</platinum><leader>Nieniey</leader><members>10</members><rank type="guild">52</rank></guild>
 <guild name="Eternity"><exppoints>1106500</exppoints><gold>0</gold><platinum>0</platinum><leader>Kurohime</leader><members>3</members><rank type="guild">53</rank></guild>
 <guild name="Samurais"><exppoints>1089000</exppoints><gold>95960</gold><platinum>79</platinum><leader>Zaikonotic</leader><members>43</members><rank type="guild">54</rank></guild>
-<guild name="New Age"><exppoints>984500</exppoints><gold>180101</gold><platinum>74</platinum><leader>Guinny</leader><members>6</members><rank type="guild">55</rank></guild>
-<guild name="Hum noy"><exppoints>922863</exppoints><gold>0</gold><platinum>20</platinum><leader>Jack</leader><members>7</members><rank type="guild">56</rank></guild>
+<guild name="Hum noy"><exppoints>1006863</exppoints><gold>0</gold><platinum>20</platinum><leader>Jack</leader><members>7</members><rank type="guild">55</rank></guild>
+<guild name="New Age"><exppoints>984500</exppoints><gold>180101</gold><platinum>74</platinum><leader>Guinny</leader><members>6</members><rank type="guild">56</rank></guild>
 <guild name="F 1"><exppoints>890070</exppoints><gold>777</gold><platinum>0</platinum><leader>Evo</leader><members>5</members><rank type="guild">57</rank></guild>
 <guild name="Brasil"><exppoints>837309</exppoints><gold>166301</gold><platinum>0</platinum><leader>Xmtx</leader><members>55</members><rank type="guild">58</rank></guild>
 <guild name="Vip"><exppoints>828366</exppoints><gold>5000</gold><platinum>0</platinum><leader>Godgirl</leader><members>8</members><rank type="guild">59</rank></guild>
@@ -6890,7 +6890,7 @@
 <guild name="VOID"><exppoints>34152</exppoints><gold>0</gold><platinum>0</platinum><leader>Banco</leader><members>30</members><rank type="guild">104</rank></guild>
 <guild name="TRIAD"><exppoints>30500</exppoints><gold>0</gold><platinum>0</platinum><leader>Triad</leader><members>13</members><rank type="guild">105</rank></guild>
 <guild name="Archersbr"><exppoints>30000</exppoints><gold>0</gold><platinum>0</platinum><leader>Prizy</leader><members>8</members><rank type="guild">106</rank></guild>
-<guild name="HepMar"><exppoints>25515</exppoints><gold>0</gold><platinum>0</platinum><leader>Rambo</leader><members>12</members><rank type="guild">107</rank></guild>
+<guild name="HepMar"><exppoints>27779</exppoints><gold>0</gold><platinum>0</platinum><leader>Rambo</leader><members>13</members><rank type="guild">107</rank></guild>
 <guild name="Nar hee"><exppoints>20000</exppoints><gold>0</gold><platinum>0</platinum><leader>Nong</leader><members>13</members><rank type="guild">108</rank></guild>
 <guild name="S I G U P"><exppoints>12600</exppoints><gold>0</gold><platinum>0</platinum><leader>Xiento</leader><members>3</members><rank type="guild">109</rank></guild>
 <guild name="INIZ"><exppoints>10500</exppoints><gold>153787</gold><platinum>0</platinum><leader>Grimmie</leader><members>22</members><rank type="guild">110</rank></guild>
