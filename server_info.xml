@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1797192499244</GeneratedAt>
+  <GeneratedAt>1797193699230</GeneratedAt>
   <WorldId>200</WorldId>
   <PlayersOnline>213</PlayersOnline>
   <TodayPeak>259</TodayPeak>
@@ -9,9 +9,14 @@
     <Id>15</Id>
     <Start>1796944509</Start>
     <End>1799536509</End>
-    <TimeRemaining>27d 3h</TimeRemaining>
+    <TimeRemaining>27d 2h</TimeRemaining>
   </Season>
-  <JailedPlayers count="13">
+  <JailedPlayers count="14">
+    <Player>
+      <Name>Konk</Name>
+      <EntryDate>2026-12-13 21:11:04</EntryDate>
+      <Duration>540</Duration>
+    </Player>
     <Player>
       <Name>Thinhyasuo</Name>
       <EntryDate>2026-11-20 16:55:54</EntryDate>
