@@ -1,17 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1797351077812</GeneratedAt>
+  <GeneratedAt>1797352277837</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>215</PlayersOnline>
+  <PlayersOnline>206</PlayersOnline>
   <TodayPeak>240</TodayPeak>
-  <TotalPlayers>19330</TotalPlayers>
+  <TotalPlayers>19331</TotalPlayers>
   <Season>
     <Id>15</Id>
     <Start>1796944509</Start>
     <End>1799536509</End>
-    <TimeRemaining>25d 7h</TimeRemaining>
+    <TimeRemaining>25d 6h</TimeRemaining>
   </Season>
-  <JailedPlayers count="13">
+  <JailedPlayers count="14">
+    <Player>
+      <Name>Babymonter</Name>
+      <EntryDate>2026-12-15 17:20:15</EntryDate>
+      <Duration>540</Duration>
+    </Player>
     <Player>
       <Name>Thinhyasuo</Name>
       <EntryDate>2026-11-20 16:55:54</EntryDate>
