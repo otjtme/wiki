@@ -7,7 +7,7 @@
 <stats>
 <level>1098</level>
 <vocation>warrior</vocation>
-<exppoints>1206847505877</exppoints>
+<exppoints>1206949700749</exppoints>
 <achievement>294</achievement>
 <guild>BUG</guild>
 <quota>5</quota>
@@ -26,7 +26,7 @@
 <stats>
 <level>1078</level>
 <vocation>wizard</vocation>
-<exppoints>1119310359552</exppoints>
+<exppoints>1119384685185</exppoints>
 <achievement>490</achievement>
 <guild>BUG</guild>
 <quota>8</quota>
@@ -64,7 +64,7 @@
 <stats>
 <level>998</level>
 <vocation>warrior</vocation>
-<exppoints>822230698272</exppoints>
+<exppoints>822280474224</exppoints>
 <achievement>176</achievement>
 <guild>BOPE</guild>
 <quota>6</quota>
@@ -81,7 +81,7 @@
 <stats>
 <level>984</level>
 <vocation>warrior</vocation>
-<exppoints>779356155494</exppoints>
+<exppoints>779406912897</exppoints>
 <achievement>210</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -99,7 +99,7 @@
 <stats>
 <level>977</level>
 <vocation>warrior</vocation>
-<exppoints>755844391290</exppoints>
+<exppoints>755961399111</exppoints>
 <achievement>269</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -135,7 +135,7 @@
 <stats>
 <level>969</level>
 <vocation>warrior</vocation>
-<exppoints>732998887953</exppoints>
+<exppoints>733081466002</exppoints>
 <achievement>181</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -151,7 +151,7 @@
 <stats>
 <level>952</level>
 <vocation>warrior</vocation>
-<exppoints>680647231011</exppoints>
+<exppoints>680758020011</exppoints>
 <achievement>247</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -188,7 +188,7 @@
 <stats>
 <level>939</level>
 <vocation>warrior</vocation>
-<exppoints>646010845606</exppoints>
+<exppoints>646108221170</exppoints>
 <achievement>325</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -207,7 +207,7 @@
 <stats>
 <level>927</level>
 <vocation>warrior</vocation>
-<exppoints>613740130545</exppoints>
+<exppoints>613792826125</exppoints>
 <achievement>295</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -225,7 +225,7 @@
 <stats>
 <level>909</level>
 <vocation>warrior</vocation>
-<exppoints>565866600895</exppoints>
+<exppoints>565906428361</exppoints>
 <achievement>296</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -243,7 +243,7 @@
 <stats>
 <level>898</level>
 <vocation>warrior</vocation>
-<exppoints>540608426686</exppoints>
+<exppoints>540637257898</exppoints>
 <achievement>248</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -262,7 +262,7 @@
 <stats>
 <level>898</level>
 <vocation>warrior</vocation>
-<exppoints>539800674442</exppoints>
+<exppoints>539860765107</exppoints>
 <achievement>313</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -280,7 +280,7 @@
 <stats>
 <level>892</level>
 <vocation>warrior</vocation>
-<exppoints>525762775737</exppoints>
+<exppoints>525767294767</exppoints>
 <achievement>155</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -296,7 +296,7 @@
 <stats>
 <level>890</level>
 <vocation>warrior</vocation>
-<exppoints>520869929908</exppoints>
+<exppoints>520876446908</exppoints>
 <achievement>239</achievement>
 <guild></guild>
 <quota>3</quota>
@@ -315,7 +315,7 @@
 <stats>
 <level>885</level>
 <vocation>wizard</vocation>
-<exppoints>507962164849</exppoints>
+<exppoints>508051978371</exppoints>
 <achievement>424</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -327,6 +327,25 @@
 <rank type="highscore_wizard">2</rank>
 <rank type="stars_global">5</rank>
 <rank type="stars_wizard">2</rank>
+</ranks>
+</character>
+<character name="Ryden">
+<stats>
+<level>884</level>
+<vocation>warrior</vocation>
+<exppoints>507056615684</exppoints>
+<achievement>319</achievement>
+<guild>BUG</guild>
+<quota>1</quota>
+<patent>Newbie</patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">19</rank>
+<rank type="highscore_warrior">17</rank>
+<rank type="stars_global">22</rank>
+<rank type="stars_warrior">13</rank>
+<rank type="pvp">43</rank>
 </ranks>
 </character>
 <character name="Luskridys">
@@ -341,29 +360,10 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">19</rank>
+<rank type="highscore_global">20</rank>
 <rank type="highscore_wizard">3</rank>
 <rank type="stars_global">8</rank>
 <rank type="stars_wizard">4</rank>
-</ranks>
-</character>
-<character name="Ryden">
-<stats>
-<level>884</level>
-<vocation>warrior</vocation>
-<exppoints>506986397380</exppoints>
-<achievement>319</achievement>
-<guild>BUG</guild>
-<quota>1</quota>
-<patent>Newbie</patent>
-<deaths></deaths>
-</stats>
-<ranks>
-<rank type="highscore_global">20</rank>
-<rank type="highscore_warrior">17</rank>
-<rank type="stars_global">22</rank>
-<rank type="stars_warrior">13</rank>
-<rank type="pvp">43</rank>
 </ranks>
 </character>
 <character name="Assasin">
@@ -386,7 +386,7 @@
 <stats>
 <level>878</level>
 <vocation>wizard</vocation>
-<exppoints>492717273703</exppoints>
+<exppoints>492796048659</exppoints>
 <achievement>381</achievement>
 <guild>BUG</guild>
 <quota>4</quota>
@@ -405,7 +405,7 @@
 <stats>
 <level>875</level>
 <vocation>warrior</vocation>
-<exppoints>486156460443</exppoints>
+<exppoints>486178618243</exppoints>
 <achievement>130</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -422,7 +422,7 @@
 <stats>
 <level>873</level>
 <vocation>warrior</vocation>
-<exppoints>482612806089</exppoints>
+<exppoints>482666701055</exppoints>
 <achievement>386</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -458,7 +458,7 @@
 <stats>
 <level>861</level>
 <vocation>warrior</vocation>
-<exppoints>455025585584</exppoints>
+<exppoints>455105630692</exppoints>
 <achievement>214</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -494,7 +494,7 @@
 <stats>
 <level>853</level>
 <vocation>warrior</vocation>
-<exppoints>440038212748</exppoints>
+<exppoints>440138512193</exppoints>
 <achievement>45</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -510,7 +510,7 @@
 <stats>
 <level>853</level>
 <vocation>warrior</vocation>
-<exppoints>439313399796</exppoints>
+<exppoints>439474461402</exppoints>
 <achievement>142</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -578,7 +578,7 @@
 <stats>
 <level>836</level>
 <vocation>wizard</vocation>
-<exppoints>405985125715</exppoints>
+<exppoints>406046433524</exppoints>
 <achievement>135</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -612,7 +612,7 @@
 <stats>
 <level>834</level>
 <vocation>warrior</vocation>
-<exppoints>401297575002</exppoints>
+<exppoints>401433734683</exppoints>
 <achievement>191</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -624,6 +624,25 @@
 <rank type="highscore_warrior">29</rank>
 <rank type="stars_warrior">86</rank>
 <rank type="pvp">45</rank>
+</ranks>
+</character>
+<character name="Deathnotee">
+<stats>
+<level>833</level>
+<vocation>wizard</vocation>
+<exppoints>399340863629</exppoints>
+<achievement>259</achievement>
+<guild>BOPE</guild>
+<quota>1</quota>
+<patent>Newbie</patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">36</rank>
+<rank type="highscore_wizard">7</rank>
+<rank type="stars_global">57</rank>
+<rank type="stars_wizard">18</rank>
+<rank type="pvp">39</rank>
 </ranks>
 </character>
 <character name="Major">
@@ -638,29 +657,10 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">36</rank>
-<rank type="highscore_wizard">7</rank>
-<rank type="stars_global">38</rank>
-<rank type="stars_wizard">14</rank>
-</ranks>
-</character>
-<character name="Deathnotee">
-<stats>
-<level>833</level>
-<vocation>wizard</vocation>
-<exppoints>399245606190</exppoints>
-<achievement>259</achievement>
-<guild>BOPE</guild>
-<quota>1</quota>
-<patent>Newbie</patent>
-<deaths></deaths>
-</stats>
-<ranks>
 <rank type="highscore_global">37</rank>
 <rank type="highscore_wizard">8</rank>
-<rank type="stars_global">57</rank>
-<rank type="stars_wizard">18</rank>
-<rank type="pvp">39</rank>
+<rank type="stars_global">38</rank>
+<rank type="stars_wizard">14</rank>
 </ranks>
 </character>
 <character name="Freen">
@@ -683,7 +683,7 @@
 <stats>
 <level>830</level>
 <vocation>warrior</vocation>
-<exppoints>393457137584</exppoints>
+<exppoints>393477832636</exppoints>
 <achievement>258</achievement>
 <guild>BOPE</guild>
 <quota>10</quota>
@@ -718,7 +718,7 @@
 <stats>
 <level>813</level>
 <vocation>wizard</vocation>
-<exppoints>362507503970</exppoints>
+<exppoints>362538654862</exppoints>
 <achievement>123</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -754,7 +754,7 @@
 <stats>
 <level>807</level>
 <vocation>warrior</vocation>
-<exppoints>350936389096</exppoints>
+<exppoints>350949257170</exppoints>
 <achievement>283</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -790,7 +790,7 @@
 <stats>
 <level>804</level>
 <vocation>warrior</vocation>
-<exppoints>346335196225</exppoints>
+<exppoints>346397391916</exppoints>
 <achievement>254</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -808,12 +808,12 @@
 <stats>
 <level>797</level>
 <vocation>warrior</vocation>
-<exppoints>335207418624</exppoints>
+<exppoints>335289481680</exppoints>
 <achievement>193</achievement>
 <guild>BOPE</guild>
 <quota>3</quota>
 <patent>Newbie</patent>
-<deaths></deaths>
+<deaths>2026-12-20 11:50:06:-0:Orc Hold:0;</deaths>
 </stats>
 <ranks>
 <rank type="highscore_global">46</rank>
@@ -826,7 +826,7 @@
 <stats>
 <level>797</level>
 <vocation>wizard</vocation>
-<exppoints>334122120732</exppoints>
+<exppoints>334210028648</exppoints>
 <achievement>400</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -879,7 +879,7 @@
 <stats>
 <level>791</level>
 <vocation>warrior</vocation>
-<exppoints>324253888971</exppoints>
+<exppoints>324313485581</exppoints>
 <achievement>221</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -898,7 +898,7 @@
 <stats>
 <level>786</level>
 <vocation>warrior</vocation>
-<exppoints>316549280076</exppoints>
+<exppoints>316555334192</exppoints>
 <achievement>321</achievement>
 <guild>H Y D R A</guild>
 <quota>5</quota>
@@ -917,7 +917,7 @@
 <stats>
 <level>784</level>
 <vocation>warrior</vocation>
-<exppoints>312966757979</exppoints>
+<exppoints>313005098915</exppoints>
 <achievement>425</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -970,7 +970,7 @@
 <stats>
 <level>777</level>
 <vocation>wizard</vocation>
-<exppoints>301735410887</exppoints>
+<exppoints>301842168257</exppoints>
 <achievement>236</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -988,7 +988,7 @@
 <stats>
 <level>775</level>
 <vocation>wizard</vocation>
-<exppoints>299659072585</exppoints>
+<exppoints>299677580353</exppoints>
 <achievement>84</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1004,7 +1004,7 @@
 <stats>
 <level>774</level>
 <vocation>warrior</vocation>
-<exppoints>297447125455</exppoints>
+<exppoints>297455704163</exppoints>
 <achievement>108</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -1021,7 +1021,7 @@
 <stats>
 <level>767</level>
 <vocation>wizard</vocation>
-<exppoints>286401051757</exppoints>
+<exppoints>286423213440</exppoints>
 <achievement>187</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1038,7 +1038,7 @@
 <stats>
 <level>763</level>
 <vocation>warrior</vocation>
-<exppoints>280850482952</exppoints>
+<exppoints>280864555962</exppoints>
 <achievement>214</achievement>
 <guild>BUG</guild>
 <quota>4</quota>
@@ -1110,7 +1110,7 @@
 <stats>
 <level>745</level>
 <vocation>warrior</vocation>
-<exppoints>255651458590</exppoints>
+<exppoints>255717578182</exppoints>
 <achievement>271</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -1145,7 +1145,7 @@
 <stats>
 <level>735</level>
 <vocation>warrior</vocation>
-<exppoints>242004538045</exppoints>
+<exppoints>242074756349</exppoints>
 <achievement>75</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -1162,7 +1162,7 @@
 <stats>
 <level>731</level>
 <vocation>warrior</vocation>
-<exppoints>237114863701</exppoints>
+<exppoints>237122960461</exppoints>
 <achievement>316</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -1197,9 +1197,9 @@
 </character>
 <character name="Kangal">
 <stats>
-<level>728</level>
+<level>729</level>
 <vocation>warrior</vocation>
-<exppoints>233393220370</exppoints>
+<exppoints>233461157818</exppoints>
 <achievement>240</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -1217,7 +1217,7 @@
 <stats>
 <level>726</level>
 <vocation>warrior</vocation>
-<exppoints>229758528334</exppoints>
+<exppoints>229814896232</exppoints>
 <achievement>126</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -1287,7 +1287,7 @@
 <stats>
 <level>714</level>
 <vocation>warrior</vocation>
-<exppoints>215723077047</exppoints>
+<exppoints>215724845016</exppoints>
 <achievement>135</achievement>
 <guild>Fucker</guild>
 <quota>0</quota>
@@ -1303,7 +1303,7 @@
 <stats>
 <level>713</level>
 <vocation>wizard</vocation>
-<exppoints>213663435675</exppoints>
+<exppoints>213734026119</exppoints>
 <achievement>85</achievement>
 <guild>BOPE</guild>
 <quota>3</quota>
@@ -1370,7 +1370,7 @@
 <stats>
 <level>697</level>
 <vocation>warrior</vocation>
-<exppoints>195010805433</exppoints>
+<exppoints>195049830606</exppoints>
 <achievement>131</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1386,7 +1386,7 @@
 <stats>
 <level>691</level>
 <vocation>warrior</vocation>
-<exppoints>189015061664</exppoints>
+<exppoints>189086362352</exppoints>
 <achievement>122</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -1403,7 +1403,7 @@
 <stats>
 <level>691</level>
 <vocation>wizard</vocation>
-<exppoints>188924920111</exppoints>
+<exppoints>188942718290</exppoints>
 <achievement>187</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -1421,7 +1421,7 @@
 <stats>
 <level>689</level>
 <vocation>warrior</vocation>
-<exppoints>186425982993</exppoints>
+<exppoints>186430284049</exppoints>
 <achievement>190</achievement>
 <guild>Fucker</guild>
 <quota>0</quota>
@@ -1457,7 +1457,7 @@
 <stats>
 <level>683</level>
 <vocation>warrior</vocation>
-<exppoints>180387859702</exppoints>
+<exppoints>180396457102</exppoints>
 <achievement>75</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1612,7 +1612,7 @@
 <stats>
 <level>657</level>
 <vocation>warrior</vocation>
-<exppoints>154210225104</exppoints>
+<exppoints>154250147914</exppoints>
 <achievement>119</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1696,7 +1696,7 @@
 <stats>
 <level>647</level>
 <vocation>warrior</vocation>
-<exppoints>145428414135</exppoints>
+<exppoints>145518752985</exppoints>
 <achievement>96</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
@@ -1765,7 +1765,7 @@
 <stats>
 <level>642</level>
 <vocation>wizard</vocation>
-<exppoints>140268712443</exppoints>
+<exppoints>140269767625</exppoints>
 <achievement>87</achievement>
 <guild>NoVs</guild>
 <quota>0</quota>
@@ -1832,7 +1832,7 @@
 <stats>
 <level>635</level>
 <vocation>wizard</vocation>
-<exppoints>134854183196</exppoints>
+<exppoints>134926926508</exppoints>
 <achievement>90</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -1849,7 +1849,7 @@
 <stats>
 <level>634</level>
 <vocation>wizard</vocation>
-<exppoints>133955676078</exppoints>
+<exppoints>133974158878</exppoints>
 <achievement>57</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -1899,12 +1899,12 @@
 <stats>
 <level>626</level>
 <vocation>warrior</vocation>
-<exppoints>127189594271</exppoints>
+<exppoints>127235909667</exppoints>
 <achievement>198</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
 <patent>Newbie</patent>
-<deaths></deaths>
+<deaths>2026-12-20 11:58:21:-0:Bonecanus:0;</deaths>
 </stats>
 <ranks>
 <rank type="highscore_global">109</rank>
@@ -2131,7 +2131,7 @@
 <stats>
 <level>603</level>
 <vocation>wizard</vocation>
-<exppoints>109561268291</exppoints>
+<exppoints>109572824847</exppoints>
 <achievement>258</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -2215,7 +2215,7 @@
 <stats>
 <level>602</level>
 <vocation>warrior</vocation>
-<exppoints>108456662569</exppoints>
+<exppoints>108489172169</exppoints>
 <achievement>242</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -2231,9 +2231,9 @@
 </character>
 <character name="Rare">
 <stats>
-<level>596</level>
+<level>597</level>
 <vocation>warrior</vocation>
-<exppoints>104796282181</exppoints>
+<exppoints>104802209842</exppoints>
 <achievement>209</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -2408,7 +2408,7 @@
 <stats>
 <level>579</level>
 <vocation>wizard</vocation>
-<exppoints>92796307366</exppoints>
+<exppoints>92818900644</exppoints>
 <achievement>210</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -2595,7 +2595,7 @@
 <stats>
 <level>565</level>
 <vocation>warrior</vocation>
-<exppoints>84140375153</exppoints>
+<exppoints>84145354413</exppoints>
 <achievement>158</achievement>
 <guild>Fucker</guild>
 <quota>0</quota>
@@ -2657,6 +2657,22 @@
 <rank type="pvp">17</rank>
 </ranks>
 </character>
+<character name="Dewezz">
+<stats>
+<level>564</level>
+<vocation>wizard</vocation>
+<exppoints>83552370549</exppoints>
+<achievement>0</achievement>
+<guild>BOPE</guild>
+<quota>0</quota>
+<patent></patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">154</rank>
+<rank type="highscore_wizard">42</rank>
+</ranks>
+</character>
 <character name="Jeffinn">
 <stats>
 <level>564</level>
@@ -2669,25 +2685,9 @@
 <deaths>2026-12-20 09:04:37:-0:Bonecanus:0;</deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">154</rank>
-<rank type="highscore_wizard">42</rank>
-<rank type="stars_wizard">89</rank>
-</ranks>
-</character>
-<character name="Dewezz">
-<stats>
-<level>564</level>
-<vocation>wizard</vocation>
-<exppoints>83531874584</exppoints>
-<achievement>0</achievement>
-<guild>BOPE</guild>
-<quota>0</quota>
-<patent></patent>
-<deaths></deaths>
-</stats>
-<ranks>
 <rank type="highscore_global">155</rank>
 <rank type="highscore_wizard">43</rank>
+<rank type="stars_wizard">89</rank>
 </ranks>
 </character>
 <character name="Elizabeht">
@@ -2843,7 +2843,7 @@
 <stats>
 <level>556</level>
 <vocation>wizard</vocation>
-<exppoints>78908339853</exppoints>
+<exppoints>78913060727</exppoints>
 <achievement>132</achievement>
 <guild>LIBERTYW1</guild>
 <quota>0</quota>
@@ -2894,7 +2894,7 @@
 <stats>
 <level>552</level>
 <vocation>wizard</vocation>
-<exppoints>77039783581</exppoints>
+<exppoints>77049805325</exppoints>
 <achievement>147</achievement>
 <guild>FURY</guild>
 <quota>0</quota>
@@ -2929,7 +2929,7 @@
 <stats>
 <level>551</level>
 <vocation>wizard</vocation>
-<exppoints>76361458485</exppoints>
+<exppoints>76380016304</exppoints>
 <achievement>235</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -3121,12 +3121,12 @@
 <stats>
 <level>541</level>
 <vocation>wizard</vocation>
-<exppoints>70734288520</exppoints>
+<exppoints>70805031376</exppoints>
 <achievement>295</achievement>
 <guild>BOPE</guild>
 <quota>1</quota>
 <patent>Newbie</patent>
-<deaths></deaths>
+<deaths>2026-12-20 11:55:57:-0:Elite Worc:0;</deaths>
 </stats>
 <ranks>
 <rank type="highscore_global">181</rank>
@@ -3157,7 +3157,7 @@
 <stats>
 <level>540</level>
 <vocation>wizard</vocation>
-<exppoints>70413946182</exppoints>
+<exppoints>70458775789</exppoints>
 <achievement>228</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -3263,7 +3263,7 @@
 <stats>
 <level>535</level>
 <vocation>warrior</vocation>
-<exppoints>67515045562</exppoints>
+<exppoints>67516961288</exppoints>
 <achievement>256</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -3299,7 +3299,7 @@
 <stats>
 <level>532</level>
 <vocation>warrior</vocation>
-<exppoints>66345247588</exppoints>
+<exppoints>66346664798</exppoints>
 <achievement>180</achievement>
 <guild>H Y D R A</guild>
 <quota>0</quota>
@@ -3497,7 +3497,7 @@
 <stats>
 <level>521</level>
 <vocation>warrior</vocation>
-<exppoints>61146581900</exppoints>
+<exppoints>61146655400</exppoints>
 <achievement>192</achievement>
 <guild>H Y D R A</guild>
 <quota>0</quota>
@@ -3549,7 +3549,7 @@
 <stats>
 <level>521</level>
 <vocation>wizard</vocation>
-<exppoints>60885763609</exppoints>
+<exppoints>60898815986</exppoints>
 <achievement>60</achievement>
 <guild>FURY</guild>
 <quota>0</quota>
@@ -3665,7 +3665,7 @@
 <stats>
 <level>518</level>
 <vocation>wizard</vocation>
-<exppoints>59404339335</exppoints>
+<exppoints>59447487107</exppoints>
 <achievement>33</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -3810,9 +3810,9 @@
 </character>
 <character name="Grimoire">
 <stats>
-<level>510</level>
+<level>511</level>
 <vocation>wizard</vocation>
-<exppoints>56103119270</exppoints>
+<exppoints>56165791644</exppoints>
 <achievement>175</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -3863,7 +3863,7 @@
 <stats>
 <level>508</level>
 <vocation>warrior</vocation>
-<exppoints>55051010570</exppoints>
+<exppoints>55051178381</exppoints>
 <achievement>52</achievement>
 <guild>NoVs</guild>
 <quota>0</quota>
@@ -4134,7 +4134,7 @@
 <stats>
 <level>504</level>
 <vocation>wizard</vocation>
-<exppoints>53420996601</exppoints>
+<exppoints>53492834521</exppoints>
 <achievement>107</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4283,7 +4283,7 @@
 <stats>
 <level>498</level>
 <vocation>wizard</vocation>
-<exppoints>50930993282</exppoints>
+<exppoints>50964663245</exppoints>
 <achievement>102</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4317,7 +4317,7 @@
 <stats>
 <level>497</level>
 <vocation>wizard</vocation>
-<exppoints>50324126391</exppoints>
+<exppoints>50360575972</exppoints>
 <achievement>137</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -4334,7 +4334,7 @@
 <stats>
 <level>496</level>
 <vocation>warrior</vocation>
-<exppoints>49984590498</exppoints>
+<exppoints>50001051714</exppoints>
 <achievement>189</achievement>
 <guild>BUG</guild>
 <quota>2</quota>
@@ -4369,7 +4369,7 @@
 <stats>
 <level>494</level>
 <vocation>wizard</vocation>
-<exppoints>49194523438</exppoints>
+<exppoints>49195175830</exppoints>
 <achievement>38</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -4450,7 +4450,7 @@
 <stats>
 <level>486</level>
 <vocation>warrior</vocation>
-<exppoints>45928279144</exppoints>
+<exppoints>45967194801</exppoints>
 <achievement>129</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4500,7 +4500,7 @@
 <stats>
 <level>481</level>
 <vocation>warrior</vocation>
-<exppoints>44406291475</exppoints>
+<exppoints>44418753041</exppoints>
 <achievement>152</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4632,7 +4632,7 @@
 <stats>
 <level>471</level>
 <vocation>wizard</vocation>
-<exppoints>40799157643</exppoints>
+<exppoints>40821398763</exppoints>
 <achievement>93</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4682,7 +4682,7 @@
 <stats>
 <level>471</level>
 <vocation>wizard</vocation>
-<exppoints>40722730615</exppoints>
+<exppoints>40724363638</exppoints>
 <achievement>247</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -4701,7 +4701,7 @@
 <stats>
 <level>469</level>
 <vocation>warrior</vocation>
-<exppoints>40026668084</exppoints>
+<exppoints>40034485364</exppoints>
 <achievement>69</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4750,7 +4750,7 @@
 <stats>
 <level>465</level>
 <vocation>warrior</vocation>
-<exppoints>38631386976</exppoints>
+<exppoints>38655137282</exppoints>
 <achievement>95</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4800,7 +4800,7 @@
 <stats>
 <level>464</level>
 <vocation>warrior</vocation>
-<exppoints>38262860614</exppoints>
+<exppoints>38303649184</exppoints>
 <achievement>56</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -4833,7 +4833,7 @@
 <stats>
 <level>462</level>
 <vocation>wizard</vocation>
-<exppoints>37785774112</exppoints>
+<exppoints>37796905638</exppoints>
 <achievement>143</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -4883,7 +4883,7 @@
 <stats>
 <level>458</level>
 <vocation>wizard</vocation>
-<exppoints>36377252445</exppoints>
+<exppoints>36386426883</exppoints>
 <achievement>73</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -4916,7 +4916,7 @@
 <stats>
 <level>457</level>
 <vocation>wizard</vocation>
-<exppoints>35918459624</exppoints>
+<exppoints>35950865438</exppoints>
 <achievement>229</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -5298,7 +5298,7 @@
 <stats>
 <level>434</level>
 <vocation>warrior</vocation>
-<exppoints>29185081126</exppoints>
+<exppoints>29194891054</exppoints>
 <achievement>56</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -5314,7 +5314,7 @@
 <stats>
 <level>432</level>
 <vocation>warrior</vocation>
-<exppoints>28835862051</exppoints>
+<exppoints>28836244251</exppoints>
 <achievement>240</achievement>
 <guild>BrForce</guild>
 <quota>0</quota>
@@ -5367,7 +5367,7 @@
 <stats>
 <level>432</level>
 <vocation>warrior</vocation>
-<exppoints>28704709954</exppoints>
+<exppoints>28705759954</exppoints>
 <achievement>200</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -5651,7 +5651,7 @@
 <stats>
 <level>417</level>
 <vocation>wizard</vocation>
-<exppoints>24881940657</exppoints>
+<exppoints>24883663519</exppoints>
 <achievement>199</achievement>
 <guild>D C</guild>
 <quota>1</quota>
@@ -5702,7 +5702,7 @@
 <stats>
 <level>414</level>
 <vocation>warrior</vocation>
-<exppoints>24131787750</exppoints>
+<exppoints>24132299800</exppoints>
 <achievement>102</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -5881,7 +5881,7 @@
 <stats>
 <level>409</level>
 <vocation>warrior</vocation>
-<exppoints>23189604539</exppoints>
+<exppoints>23190610089</exppoints>
 <achievement>223</achievement>
 <guild>FURY</guild>
 <quota>0</quota>
@@ -5977,6 +5977,23 @@
 <rank type="stars_wizard">20</rank>
 </ranks>
 </character>
+<character name="Lught">
+<stats>
+<level>404</level>
+<vocation>wizard</vocation>
+<exppoints>21915474431</exppoints>
+<achievement>167</achievement>
+<guild>I</guild>
+<quota>0</quota>
+<patent></patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">352</rank>
+<rank type="highscore_wizard">122</rank>
+<rank type="stars_wizard">48</rank>
+</ranks>
+</character>
 <character name="Klaus">
 <stats>
 <level>404</level>
@@ -5989,25 +6006,8 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">352</rank>
-<rank type="highscore_wizard">122</rank>
-</ranks>
-</character>
-<character name="Lught">
-<stats>
-<level>404</level>
-<vocation>wizard</vocation>
-<exppoints>21912683391</exppoints>
-<achievement>167</achievement>
-<guild>I</guild>
-<quota>0</quota>
-<patent></patent>
-<deaths></deaths>
-</stats>
-<ranks>
 <rank type="highscore_global">353</rank>
 <rank type="highscore_wizard">123</rank>
-<rank type="stars_wizard">48</rank>
 </ranks>
 </character>
 <character name="Shirooni">
@@ -6097,7 +6097,7 @@
 <stats>
 <level>401</level>
 <vocation>wizard</vocation>
-<exppoints>21229189624</exppoints>
+<exppoints>21231866521</exppoints>
 <achievement>50</achievement>
 <guild>H Y D R A</guild>
 <quota>0</quota>
@@ -6195,7 +6195,7 @@
 <stats>
 <level>397</level>
 <vocation>warrior</vocation>
-<exppoints>20455961964</exppoints>
+<exppoints>20456726242</exppoints>
 <achievement>95</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -6211,7 +6211,7 @@
 <stats>
 <level>396</level>
 <vocation>wizard</vocation>
-<exppoints>20221231921</exppoints>
+<exppoints>20244381828</exppoints>
 <achievement>23</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -6292,9 +6292,9 @@
 </character>
 <character name="Hakina">
 <stats>
-<level>391</level>
+<level>392</level>
 <vocation>wizard</vocation>
-<exppoints>19376805279</exppoints>
+<exppoints>19380093179</exppoints>
 <achievement>12</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -6306,6 +6306,22 @@
 <rank type="highscore_wizard">131</rank>
 </ranks>
 </character>
+<character name="Gnexxting">
+<stats>
+<level>390</level>
+<vocation>warrior</vocation>
+<exppoints>19081679790</exppoints>
+<achievement>39</achievement>
+<guild>BOPE</guild>
+<quota>0</quota>
+<patent>Newbie</patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">372</rank>
+<rank type="highscore_warrior">241</rank>
+</ranks>
+</character>
 <character name="Ains">
 <stats>
 <level>390</level>
@@ -6315,22 +6331,6 @@
 <guild></guild>
 <quota>0</quota>
 <patent></patent>
-<deaths></deaths>
-</stats>
-<ranks>
-<rank type="highscore_global">372</rank>
-<rank type="highscore_warrior">241</rank>
-</ranks>
-</character>
-<character name="Gnexxting">
-<stats>
-<level>390</level>
-<vocation>warrior</vocation>
-<exppoints>19051400543</exppoints>
-<achievement>39</achievement>
-<guild>BOPE</guild>
-<quota>0</quota>
-<patent>Newbie</patent>
 <deaths></deaths>
 </stats>
 <ranks>
@@ -6424,7 +6424,7 @@
 <stats>
 <level>386</level>
 <vocation>warrior</vocation>
-<exppoints>18278342898</exppoints>
+<exppoints>18289720914</exppoints>
 <achievement>134</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -6456,7 +6456,7 @@
 <stats>
 <level>385</level>
 <vocation>warrior</vocation>
-<exppoints>18122925130</exppoints>
+<exppoints>18157937740</exppoints>
 <achievement>56</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -6622,7 +6622,7 @@
 <stats>
 <level>380</level>
 <vocation>wizard</vocation>
-<exppoints>17245031592</exppoints>
+<exppoints>17246995405</exppoints>
 <achievement>80</achievement>
 <guild>Darkness</guild>
 <quota>0</quota>
@@ -6738,7 +6738,7 @@
 <stats>
 <level>378</level>
 <vocation>warrior</vocation>
-<exppoints>16840922560</exppoints>
+<exppoints>16843024660</exppoints>
 <achievement>132</achievement>
 <guild>Nar hee</guild>
 <quota>0</quota>
@@ -6754,7 +6754,7 @@
 <stats>
 <level>378</level>
 <vocation>warrior</vocation>
-<exppoints>16758350252</exppoints>
+<exppoints>16762243844</exppoints>
 <achievement>149</achievement>
 <guild>Monarchy</guild>
 <quota>0</quota>
@@ -6818,7 +6818,7 @@
 <guild name="Mthrfvk"><exppoints>1256000</exppoints><gold>0</gold><platinum>0</platinum><leader>Mahyongwys</leader><members>6</members><rank type="guild">31</rank></guild>
 <guild name="Siih"><exppoints>1026500</exppoints><gold>2843</gold><platinum>4</platinum><leader>Siii</leader><members>12</members><rank type="guild">32</rank></guild>
 <guild name="R A D A K"><exppoints>1008000</exppoints><gold>200</gold><platinum>60</platinum><leader>Piasau</leader><members>33</members><rank type="guild">33</rank></guild>
-<guild name="D C"><exppoints>1006457</exppoints><gold>1380000</gold><platinum>0</platinum><leader>Djsoda</leader><members>5</members><rank type="guild">34</rank></guild>
+<guild name="D C"><exppoints>1006457</exppoints><gold>1610000</gold><platinum>0</platinum><leader>Djsoda</leader><members>5</members><rank type="guild">34</rank></guild>
 <guild name="Jembut"><exppoints>942134</exppoints><gold>0</gold><platinum>0</platinum><leader>Gembel</leader><members>4</members><rank type="guild">35</rank></guild>
 <guild name="KAPLA"><exppoints>928000</exppoints><gold>300</gold><platinum>20</platinum><leader>Karen</leader><members>6</members><rank type="guild">36</rank></guild>
 <guild name="Reboos"><exppoints>888408</exppoints><gold>0</gold><platinum>0</platinum><leader>Godzila</leader><members>5</members><rank type="guild">37</rank></guild>
