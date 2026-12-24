@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1798076830828</GeneratedAt>
+  <GeneratedAt>1798078090809</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>84</PlayersOnline>
+  <PlayersOnline>68</PlayersOnline>
   <TodayPeak>87</TodayPeak>
   <TotalPlayers>19571</TotalPlayers>
   <Season>
@@ -11,7 +11,12 @@
     <End>1799536509</End>
     <TimeRemaining>16d 21h</TimeRemaining>
   </Season>
-  <JailedPlayers count="13">
+  <JailedPlayers count="14">
+    <Player>
+      <Name>Reydud</Name>
+      <EntryDate>2026-12-24 02:52:19</EntryDate>
+      <Duration>1</Duration>
+    </Player>
     <Player>
       <Name>Thinhyasuo</Name>
       <EntryDate>2026-11-20 16:55:54</EntryDate>

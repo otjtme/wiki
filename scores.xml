@@ -594,7 +594,7 @@
 <stats>
 <level>840</level>
 <vocation>wizard</vocation>
-<exppoints>413041739015</exppoints>
+<exppoints>413046936207</exppoints>
 <achievement>205</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -935,7 +935,7 @@
 <stats>
 <level>786</level>
 <vocation>warrior</vocation>
-<exppoints>316006376817</exppoints>
+<exppoints>316006778426</exppoints>
 <achievement>124</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -1129,7 +1129,7 @@
 <stats>
 <level>742</level>
 <vocation>warrior</vocation>
-<exppoints>250794387189</exppoints>
+<exppoints>250796087659</exppoints>
 <achievement>75</achievement>
 <guild>BUG</guild>
 <quota>1</quota>
@@ -1162,7 +1162,7 @@
 <stats>
 <level>734</level>
 <vocation>warrior</vocation>
-<exppoints>240634295129</exppoints>
+<exppoints>240639247113</exppoints>
 <achievement>240</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -1998,7 +1998,7 @@
 <stats>
 <level>614</level>
 <vocation>warrior</vocation>
-<exppoints>117553653001</exppoints>
+<exppoints>117555338727</exppoints>
 <achievement>187</achievement>
 <guild>NoVs</guild>
 <quota>0</quota>
@@ -2033,7 +2033,7 @@
 <stats>
 <level>612</level>
 <vocation>wizard</vocation>
-<exppoints>116345465570</exppoints>
+<exppoints>116347200446</exppoints>
 <achievement>104</achievement>
 <guild>LIBERTYW1</guild>
 <quota>0</quota>
@@ -2235,7 +2235,7 @@
 <stats>
 <level>598</level>
 <vocation>warrior</vocation>
-<exppoints>105984895760</exppoints>
+<exppoints>105985297980</exppoints>
 <achievement>209</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -2842,6 +2842,23 @@
 <rank type="stars_wizard">26</rank>
 </ranks>
 </character>
+<character name="Kimzy">
+<stats>
+<level>556</level>
+<vocation>wizard</vocation>
+<exppoints>78966205703</exppoints>
+<achievement>136</achievement>
+<guild>LIBERTYW1</guild>
+<quota>0</quota>
+<patent>Newbie</patent>
+<deaths>2026-12-24 01:35:31:-0:Chefe:1;</deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">165</rank>
+<rank type="highscore_wizard">47</rank>
+<rank type="stars_wizard">66</rank>
+</ranks>
+</character>
 <character name="Panda">
 <stats>
 <level>556</level>
@@ -2854,26 +2871,9 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">165</rank>
-<rank type="highscore_wizard">47</rank>
-<rank type="pvp">27</rank>
-</ranks>
-</character>
-<character name="Kimzy">
-<stats>
-<level>556</level>
-<vocation>wizard</vocation>
-<exppoints>78964428988</exppoints>
-<achievement>136</achievement>
-<guild>LIBERTYW1</guild>
-<quota>0</quota>
-<patent>Newbie</patent>
-<deaths>2026-12-24 01:35:31:-0:Chefe:1;</deaths>
-</stats>
-<ranks>
 <rank type="highscore_global">166</rank>
 <rank type="highscore_wizard">48</rank>
-<rank type="stars_wizard">66</rank>
+<rank type="pvp">27</rank>
 </ranks>
 </character>
 <character name="Deathsize">
@@ -4454,7 +4454,7 @@
 <stats>
 <level>488</level>
 <vocation>wizard</vocation>
-<exppoints>46997843264</exppoints>
+<exppoints>46999343264</exppoints>
 <achievement>93</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4684,7 +4684,7 @@
 <stats>
 <level>475</level>
 <vocation>warrior</vocation>
-<exppoints>41997266093</exppoints>
+<exppoints>41997375704</exppoints>
 <achievement>93</achievement>
 <guild>BrForce</guild>
 <quota>1</quota>
@@ -5318,7 +5318,7 @@
 <stats>
 <level>436</level>
 <vocation>warrior</vocation>
-<exppoints>29729294764</exppoints>
+<exppoints>29729419764</exppoints>
 <achievement>191</achievement>
 <guild>TGLEPQBAZ</guild>
 <quota>0</quota>
@@ -5335,7 +5335,7 @@
 <stats>
 <level>433</level>
 <vocation>warrior</vocation>
-<exppoints>29066472707</exppoints>
+<exppoints>29066515211</exppoints>
 <achievement>240</achievement>
 <guild>BrForce</guild>
 <quota>0</quota>
@@ -6048,7 +6048,7 @@
 <stats>
 <level>405</level>
 <vocation>warrior</vocation>
-<exppoints>22132747783</exppoints>
+<exppoints>22133360006</exppoints>
 <achievement>54</achievement>
 <guild>BOPE</guild>
 <quota>0</quota>
@@ -6788,8 +6788,8 @@
 <guild name="BUG"><exppoints>114248413</exppoints><gold>54001</gold><platinum>1000</platinum><leader>Weedking</leader><members>69</members><rank type="guild">1</rank></guild>
 <guild name="BOPE"><exppoints>72511988</exppoints><gold>0</gold><platinum>3227</platinum><leader>Bopeadm</leader><members>60</members><rank type="guild">2</rank></guild>
 <guild name="LIBERTYW1"><exppoints>46221506</exppoints><gold>409470</gold><platinum>300</platinum><leader>Ivibueno</leader><members>69</members><rank type="guild">3</rank></guild>
-<guild name="Monarchy"><exppoints>35342897</exppoints><gold>1000</gold><platinum>0</platinum><leader>Birddaddy</leader><members>49</members><rank type="guild">4</rank></guild>
-<guild name="NoVs"><exppoints>27998411</exppoints><gold>0</gold><platinum>4</platinum><leader>Kinggzz</leader><members>25</members><rank type="guild">5</rank></guild>
+<guild name="Monarchy"><exppoints>35432897</exppoints><gold>1000</gold><platinum>0</platinum><leader>Birddaddy</leader><members>49</members><rank type="guild">4</rank></guild>
+<guild name="NoVs"><exppoints>27998411</exppoints><gold>0</gold><platinum>4</platinum><leader>Kinggzz</leader><members>24</members><rank type="guild">5</rank></guild>
 <guild name="FESTIVAL"><exppoints>26709736</exppoints><gold>1000</gold><platinum>0</platinum><leader>Roninn</leader><members>22</members><rank type="guild">6</rank></guild>
 <guild name="TGLEPQBAZ"><exppoints>25113342</exppoints><gold>0</gold><platinum>0</platinum><leader>Yumii</leader><members>20</members><rank type="guild">7</rank></guild>
 <guild name="Fucker"><exppoints>20887408</exppoints><gold>305</gold><platinum>0</platinum><leader>Rolex</leader><members>55</members><rank type="guild">8</rank></guild>
@@ -6835,8 +6835,8 @@
 <guild name="OGGY"><exppoints>325000</exppoints><gold>2000</gold><platinum>0</platinum><leader>Beast</leader><members>5</members><rank type="guild">48</rank></guild>
 <guild name="Unforgiv3n"><exppoints>320612</exppoints><gold>0</gold><platinum>0</platinum><leader>Hunterra</leader><members>3</members><rank type="guild">49</rank></guild>
 <guild name="BOOST EXP"><exppoints>275500</exppoints><gold>0</gold><platinum>0</platinum><leader>Gukop</leader><members>3</members><rank type="guild">50</rank></guild>
-<guild name="UNITY"><exppoints>266948</exppoints><gold>10000</gold><platinum>0</platinum><leader>Innocent</leader><members>14</members><rank type="guild">51</rank></guild>
-<guild name="Gay2"><exppoints>259500</exppoints><gold>0</gold><platinum>0</platinum><leader>Nidayai</leader><members>6</members><rank type="guild">52</rank></guild>
+<guild name="Gay2"><exppoints>269500</exppoints><gold>0</gold><platinum>0</platinum><leader>Nidayai</leader><members>7</members><rank type="guild">51</rank></guild>
+<guild name="UNITY"><exppoints>266948</exppoints><gold>10000</gold><platinum>0</platinum><leader>Innocent</leader><members>14</members><rank type="guild">52</rank></guild>
 <guild name="Samurais"><exppoints>239000</exppoints><gold>95960</gold><platinum>79</platinum><leader>Zaikonotic</leader><members>43</members><rank type="guild">53</rank></guild>
 <guild name="PRIKITOS"><exppoints>196670</exppoints><gold>0</gold><platinum>100</platinum><leader>Xana</leader><members>7</members><rank type="guild">54</rank></guild>
 <guild name="Laos"><exppoints>158000</exppoints><gold>40</gold><platinum>0</platinum><leader>Kingexp</leader><members>8</members><rank type="guild">55</rank></guild>
