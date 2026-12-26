@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <ServerInfo>
-  <GeneratedAt>1798302737740</GeneratedAt>
+  <GeneratedAt>1798303937769</GeneratedAt>
   <WorldId>200</WorldId>
-  <PlayersOnline>222</PlayersOnline>
+  <PlayersOnline>215</PlayersOnline>
   <TodayPeak>242</TodayPeak>
   <TotalPlayers>19625</TotalPlayers>
   <Season>
@@ -11,7 +11,12 @@
     <End>1799536509</End>
     <TimeRemaining>14d 6h</TimeRemaining>
   </Season>
-  <JailedPlayers count="13">
+  <JailedPlayers count="14">
+    <Player>
+      <Name>Ragnarokk</Name>
+      <EntryDate>2026-12-26 17:40:03</EntryDate>
+      <Duration>540</Duration>
+    </Player>
     <Player>
       <Name>Thinhyasuo</Name>
       <EntryDate>2026-11-20 16:55:54</EntryDate>
