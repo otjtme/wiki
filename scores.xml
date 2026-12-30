@@ -1510,7 +1510,7 @@
 <stats>
 <level>677</level>
 <vocation>warrior</vocation>
-<exppoints>174434034137</exppoints>
+<exppoints>174434188837</exppoints>
 <achievement>212</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -2476,7 +2476,7 @@
 <stats>
 <level>578</level>
 <vocation>wizard</vocation>
-<exppoints>92061617095</exppoints>
+<exppoints>92061617143</exppoints>
 <achievement>199</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -2510,7 +2510,7 @@
 <stats>
 <level>577</level>
 <vocation>warrior</vocation>
-<exppoints>91585151712</exppoints>
+<exppoints>91585246912</exppoints>
 <achievement>80</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -2545,7 +2545,7 @@
 <stats>
 <level>574</level>
 <vocation>wizard</vocation>
-<exppoints>89777752569</exppoints>
+<exppoints>89777895369</exppoints>
 <achievement>113</achievement>
 <guild></guild>
 <quota>1</quota>
@@ -3092,7 +3092,7 @@
 <stats>
 <level>548</level>
 <vocation>warrior</vocation>
-<exppoints>74352306373</exppoints>
+<exppoints>74356053982</exppoints>
 <achievement>261</achievement>
 <guild>BUG</guild>
 <quota>5</quota>
@@ -3774,7 +3774,7 @@
 <stats>
 <level>515</level>
 <vocation>warrior</vocation>
-<exppoints>58051582316</exppoints>
+<exppoints>58051641816</exppoints>
 <achievement>60</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -3859,7 +3859,7 @@
 <stats>
 <level>513</level>
 <vocation>wizard</vocation>
-<exppoints>57158280962</exppoints>
+<exppoints>57160951832</exppoints>
 <achievement>26</achievement>
 <guild>TGLEPQBAZ</guild>
 <quota>0</quota>
@@ -3939,7 +3939,7 @@
 <stats>
 <level>510</level>
 <vocation>wizard</vocation>
-<exppoints>55726435247</exppoints>
+<exppoints>55729800360</exppoints>
 <achievement>38</achievement>
 <guild></guild>
 <quota>0</quota>
@@ -4006,7 +4006,7 @@
 <stats>
 <level>508</level>
 <vocation>wizard</vocation>
-<exppoints>55102466763</exppoints>
+<exppoints>55102480122</exppoints>
 <achievement>147</achievement>
 <guild>Fucker</guild>
 <quota>0</quota>
@@ -4024,7 +4024,7 @@
 <stats>
 <level>508</level>
 <vocation>warrior</vocation>
-<exppoints>54920179492</exppoints>
+<exppoints>54921465786</exppoints>
 <achievement>132</achievement>
 <guild>Monarchy</guild>
 <quota>0</quota>
@@ -4472,7 +4472,7 @@
 <stats>
 <level>495</level>
 <vocation>warrior</vocation>
-<exppoints>49723061784</exppoints>
+<exppoints>49724113501</exppoints>
 <achievement>102</achievement>
 <guild>Monarchy</guild>
 <quota>0</quota>
@@ -4539,7 +4539,7 @@
 <stats>
 <level>494</level>
 <vocation>warrior</vocation>
-<exppoints>49053306508</exppoints>
+<exppoints>49053549268</exppoints>
 <achievement>106</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -4556,7 +4556,7 @@
 <stats>
 <level>493</level>
 <vocation>warrior</vocation>
-<exppoints>48820174384</exppoints>
+<exppoints>48822859481</exppoints>
 <achievement>71</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -5469,6 +5469,23 @@
 <rank type="highscore_warrior">210</rank>
 </ranks>
 </character>
+<character name="Kiboo">
+<stats>
+<level>431</level>
+<vocation>wizard</vocation>
+<exppoints>28540670253</exppoints>
+<achievement>142</achievement>
+<guild>Monarchy</guild>
+<quota>0</quota>
+<patent>Newbie</patent>
+<deaths></deaths>
+</stats>
+<ranks>
+<rank type="highscore_global">321</rank>
+<rank type="highscore_wizard">111</rank>
+<rank type="stars_wizard">65</rank>
+</ranks>
+</character>
 <character name="Excilon">
 <stats>
 <level>431</level>
@@ -5481,27 +5498,10 @@
 <deaths></deaths>
 </stats>
 <ranks>
-<rank type="highscore_global">321</rank>
+<rank type="highscore_global">322</rank>
 <rank type="highscore_warrior">211</rank>
 <rank type="stars_global">88</rank>
 <rank type="stars_warrior">61</rank>
-</ranks>
-</character>
-<character name="Kiboo">
-<stats>
-<level>431</level>
-<vocation>wizard</vocation>
-<exppoints>28538880885</exppoints>
-<achievement>142</achievement>
-<guild>Monarchy</guild>
-<quota>0</quota>
-<patent>Newbie</patent>
-<deaths></deaths>
-</stats>
-<ranks>
-<rank type="highscore_global">322</rank>
-<rank type="highscore_wizard">111</rank>
-<rank type="stars_wizard">65</rank>
 </ranks>
 </character>
 <character name="Guard">
@@ -6411,7 +6411,7 @@
 <stats>
 <level>394</level>
 <vocation>warrior</vocation>
-<exppoints>19813751535</exppoints>
+<exppoints>19814942731</exppoints>
 <achievement>150</achievement>
 <guild>BUG</guild>
 <quota>0</quota>
@@ -6790,7 +6790,7 @@
 <guilds>
 <guild name="BUG"><exppoints>120000000</exppoints><gold>54001</gold><platinum>1000</platinum><leader>Weedking</leader><members>68</members><rank type="guild">1</rank></guild>
 <guild name="BOPE"><exppoints>103803384</exppoints><gold>0</gold><platinum>12807</platinum><leader>Bopeadm</leader><members>68</members><rank type="guild">2</rank></guild>
-<guild name="Monarchy"><exppoints>78591480</exppoints><gold>17511100</gold><platinum>3771</platinum><leader>Birddaddy</leader><members>54</members><rank type="guild">3</rank></guild>
+<guild name="Monarchy"><exppoints>78706796</exppoints><gold>18261100</gold><platinum>3771</platinum><leader>Birddaddy</leader><members>55</members><rank type="guild">3</rank></guild>
 <guild name="LIBERTYW1"><exppoints>65025689</exppoints><gold>415470</gold><platinum>300</platinum><leader>Ivibueno</leader><members>70</members><rank type="guild">4</rank></guild>
 <guild name="NoVs"><exppoints>38131569</exppoints><gold>0</gold><platinum>4</platinum><leader>Kinggzz</leader><members>22</members><rank type="guild">5</rank></guild>
 <guild name="FESTIVAL"><exppoints>35930192</exppoints><gold>1000</gold><platinum>0</platinum><leader>Maiyho</leader><members>14</members><rank type="guild">6</rank></guild>
@@ -6802,7 +6802,7 @@
 <guild name="Gia"><exppoints>17336007</exppoints><gold>312</gold><platinum>1008</platinum><leader>Tigerla</leader><members>8</members><rank type="guild">12</rank></guild>
 <guild name="FURY"><exppoints>15391931</exppoints><gold>8409</gold><platinum>5</platinum><leader>Yorh</leader><members>33</members><rank type="guild">13</rank></guild>
 <guild name="H Y D R A"><exppoints>13907845</exppoints><gold>0</gold><platinum>0</platinum><leader>Liza</leader><members>10</members><rank type="guild">14</rank></guild>
-<guild name="Okaije"><exppoints>13321764</exppoints><gold>0</gold><platinum>120</platinum><leader>Viiwiz</leader><members>11</members><rank type="guild">15</rank></guild>
+<guild name="Okaije"><exppoints>13321764</exppoints><gold>0</gold><platinum>120</platinum><leader>Viiwiz</leader><members>10</members><rank type="guild">15</rank></guild>
 <guild name="Hum noy"><exppoints>12331884</exppoints><gold>0</gold><platinum>20</platinum><leader>Jack</leader><members>11</members><rank type="guild">16</rank></guild>
 <guild name="Darkness"><exppoints>12296328</exppoints><gold>0</gold><platinum>40</platinum><leader>Beelsebub</leader><members>15</members><rank type="guild">17</rank></guild>
 <guild name="GADUK UTD"><exppoints>11031762</exppoints><gold>1</gold><platinum>0</platinum><leader>Valentine</leader><members>13</members><rank type="guild">18</rank></guild>
